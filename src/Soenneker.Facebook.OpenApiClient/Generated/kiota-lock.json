@@ -1,6 +1,6 @@
 {
   "descriptionHash": "0DBFA2CCEA3FCDF72D15CB79E7AFC9801221E3960E57D1DD81CA5AE8F79D5274AD9ED3E8054975B799BE76F273BE8FE1072AC30D6D4F143F8C76A05C2D2D0181",
-  "descriptionLocation": "../../../temp_7235e017241c434aa0ec63a2cb210568/openapi.fixed.json",
+  "descriptionLocation": "../../../temp_7f17beb6920f40c5bbe951d9b5381852/openapi.fixed.json",
   "lockFileVersion": "1.0.0",
   "kiotaVersion": "1.39.0",
   "clientClassName": "FacebookOpenApiClient",
