@@ -275660,7 +275660,7 @@
   ],
   "x-meta-source": {
     "repository": "https://github.com/facebook/facebook-business-sdk-codegen",
-    "revision": "9c2b4b25ef5bf5370e6ce6244f9e964773344c6a",
+    "revision": "480aef3753dd113e72274b068b2b3cb396b37dcd",
     "profile": "Facebook",
     "sourceOperationCount": 1552,
     "includedOperationCount": 1552,

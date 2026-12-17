@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "7F07C64BF5C01E5959E7CBADC6C0B1DF3E853574C7557A144D6D52402528E4C47AA4AFC16B7F92406BBA5C3A652C4402CDA7C0EA377512755D0DFE7572BC2433",
-  "descriptionLocation": "../../../temp_018a2233f1ed45a89511adb258a4cbf6/openapi.fixed.json",
+  "descriptionHash": "FFD428A80AAE766D3491E1579C3E0A7DA488E1DBDB96E117ACC5922D0748F5E5F0736A08ACA5AB1ECDE85DB0E7E2D7C56CE871A06BD1053B3A0A3FEF2CF224DF",
+  "descriptionLocation": "../../../temp_b20d12c3d21f4768881f11b224dc6eab/openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "FacebookOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Facebook.OpenApiClient",
