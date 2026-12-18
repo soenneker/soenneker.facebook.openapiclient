@@ -161,9 +161,6 @@ using Soenneker.Facebook.OpenApiClient.Item.Collaborative_media;
 using Soenneker.Facebook.OpenApiClient.Item.Collaborators;
 using Soenneker.Facebook.OpenApiClient.Item.Comments;
 using Soenneker.Facebook.OpenApiClient.Item.Commerce_merchant_settings;
-using Soenneker.Facebook.OpenApiClient.Item.Commerce_orders;
-using Soenneker.Facebook.OpenApiClient.Item.Commerce_payouts;
-using Soenneker.Facebook.OpenApiClient.Item.Commerce_transactions;
 using Soenneker.Facebook.OpenApiClient.Item.Connected_client_businesses;
 using Soenneker.Facebook.OpenApiClient.Item.Connected_instagram_accounts;
 using Soenneker.Facebook.OpenApiClient.Item.Connected_instagram_accounts_with_iabp;
@@ -176,7 +173,6 @@ using Soenneker.Facebook.OpenApiClient.Item.Contained_pages;
 using Soenneker.Facebook.OpenApiClient.Item.Contained_pixels;
 using Soenneker.Facebook.OpenApiClient.Item.Contained_product_catalogs;
 using Soenneker.Facebook.OpenApiClient.Item.Content_publishing_limit;
-using Soenneker.Facebook.OpenApiClient.Item.Conversation_analytics;
 using Soenneker.Facebook.OpenApiClient.Item.Conversations;
 using Soenneker.Facebook.OpenApiClient.Item.Conversion_events;
 using Soenneker.Facebook.OpenApiClient.Item.Conversion_goals;
@@ -184,9 +180,7 @@ using Soenneker.Facebook.OpenApiClient.Item.Copies;
 using Soenneker.Facebook.OpenApiClient.Item.Copyright_manual_claims;
 using Soenneker.Facebook.OpenApiClient.Item.Cpas_business_setup_config;
 using Soenneker.Facebook.OpenApiClient.Item.Cpas_merchant_config;
-using Soenneker.Facebook.OpenApiClient.Item.Creative_diagnostics;
 using Soenneker.Facebook.OpenApiClient.Item.Creative_folders;
-using Soenneker.Facebook.OpenApiClient.Item.Creative_generations;
 using Soenneker.Facebook.OpenApiClient.Item.Creative_insights;
 using Soenneker.Facebook.OpenApiClient.Item.Creative_stickers;
 using Soenneker.Facebook.OpenApiClient.Item.Creator_asset_creatives;
@@ -455,7 +449,6 @@ using Soenneker.Facebook.OpenApiClient.Item.Shared_account_info;
 using Soenneker.Facebook.OpenApiClient.Item.Shared_accounts;
 using Soenneker.Facebook.OpenApiClient.Item.Shared_agencies;
 using Soenneker.Facebook.OpenApiClient.Item.Sharedposts;
-using Soenneker.Facebook.OpenApiClient.Item.Shipments;
 using Soenneker.Facebook.OpenApiClient.Item.Shipping_profiles;
 using Soenneker.Facebook.OpenApiClient.Item.Shop_setup_status;
 using Soenneker.Facebook.OpenApiClient.Item.Shops;
@@ -1334,21 +1327,6 @@ namespace Soenneker.Facebook.OpenApiClient.Item
         {
             get => new global::Soenneker.Facebook.OpenApiClient.Item.Commerce_merchant_settings.Commerce_merchant_settingsRequestBuilder(PathParameters, RequestAdapter);
         }
-        /// <summary>The commerce_orders property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Commerce_orders.Commerce_ordersRequestBuilder Commerce_orders
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Commerce_orders.Commerce_ordersRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The commerce_payouts property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Commerce_payouts.Commerce_payoutsRequestBuilder Commerce_payouts
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Commerce_payouts.Commerce_payoutsRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The commerce_transactions property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Commerce_transactions.Commerce_transactionsRequestBuilder Commerce_transactions
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Commerce_transactions.Commerce_transactionsRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>The connected_client_businesses property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Item.Connected_client_businesses.Connected_client_businessesRequestBuilder Connected_client_businesses
         {
@@ -1409,11 +1387,6 @@ namespace Soenneker.Facebook.OpenApiClient.Item
         {
             get => new global::Soenneker.Facebook.OpenApiClient.Item.Content_publishing_limit.Content_publishing_limitRequestBuilder(PathParameters, RequestAdapter);
         }
-        /// <summary>The conversation_analytics property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Conversation_analytics.Conversation_analyticsRequestBuilder Conversation_analytics
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Conversation_analytics.Conversation_analyticsRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>The conversations property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Item.Conversations.ConversationsRequestBuilder Conversations
         {
@@ -1449,20 +1422,10 @@ namespace Soenneker.Facebook.OpenApiClient.Item
         {
             get => new global::Soenneker.Facebook.OpenApiClient.Item.Cpas_merchant_config.Cpas_merchant_configRequestBuilder(PathParameters, RequestAdapter);
         }
-        /// <summary>The creative_diagnostics property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Creative_diagnostics.Creative_diagnosticsRequestBuilder Creative_diagnostics
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Creative_diagnostics.Creative_diagnosticsRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>The creative_folders property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Item.Creative_folders.Creative_foldersRequestBuilder Creative_folders
         {
             get => new global::Soenneker.Facebook.OpenApiClient.Item.Creative_folders.Creative_foldersRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The creative_generations property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Creative_generations.Creative_generationsRequestBuilder Creative_generations
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Creative_generations.Creative_generationsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The creative_insights property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Item.Creative_insights.Creative_insightsRequestBuilder Creative_insights
@@ -2803,11 +2766,6 @@ namespace Soenneker.Facebook.OpenApiClient.Item
         public global::Soenneker.Facebook.OpenApiClient.Item.Sharedposts.SharedpostsRequestBuilder Sharedposts
         {
             get => new global::Soenneker.Facebook.OpenApiClient.Item.Sharedposts.SharedpostsRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The shipments property</summary>
-        public global::Soenneker.Facebook.OpenApiClient.Item.Shipments.ShipmentsRequestBuilder Shipments
-        {
-            get => new global::Soenneker.Facebook.OpenApiClient.Item.Shipments.ShipmentsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The shipping_profiles property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Item.Shipping_profiles.Shipping_profilesRequestBuilder Shipping_profiles

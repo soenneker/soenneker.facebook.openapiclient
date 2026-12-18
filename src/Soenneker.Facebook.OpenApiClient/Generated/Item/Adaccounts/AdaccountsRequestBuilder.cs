@@ -22,7 +22,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adaccounts
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AdaccountsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adaccounts{?adaccounts*,after*,before*,business*,date_format*,fields*,filtering*,limit*,permissions*,sort*,summary*,timezone*}", pathParameters)
+        public AdaccountsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adaccounts{?after*,before*,business*,date_format*,fields*,filtering*,limit*,permissions*,sort*,summary*,timezone*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adaccounts
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AdaccountsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adaccounts{?adaccounts*,after*,before*,business*,date_format*,fields*,filtering*,limit*,permissions*,sort*,summary*,timezone*}", rawUrl)
+        public AdaccountsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adaccounts{?after*,before*,business*,date_format*,fields*,filtering*,limit*,permissions*,sort*,summary*,timezone*}", rawUrl)
         {
         }
         /// <returns>A <see cref="global::Soenneker.Facebook.OpenApiClient.Models.DeleteIdAdaccounts200Response"/></returns>
@@ -106,7 +106,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adaccounts
         public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.Facebook.OpenApiClient.Item.Adaccounts.AdaccountsRequestBuilder.AdaccountsRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
         {
 #endif
-            var requestInfo = new RequestInformation(Method.DELETE, UrlTemplate, PathParameters);
+            var requestInfo = new RequestInformation(Method.DELETE, "{+baseurl}/{nodeId}/adaccounts?adaccounts={adaccounts}", PathParameters);
             requestInfo.Configure(requestConfiguration);
             requestInfo.Headers.TryAdd("Accept", "application/json");
             return requestInfo;

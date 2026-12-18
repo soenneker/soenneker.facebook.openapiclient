@@ -69,6 +69,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("purchase_order_number") is { } nullNodePurchaseOrderNumber && nullNodePurchaseOrderNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PurchaseOrderNumber = null;
             if (parseNode.GetChildNode("service_pricing_policy") is null) { _explicitNullValueServicePricingPolicy = default!; _explicitNullProperties?.Remove("service_pricing_policy"); }
             else if (parseNode.GetChildNode("service_pricing_policy") is { } nullNodeServicePricingPolicy && nullNodeServicePricingPolicy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServicePricingPolicy = null;
+            if (parseNode.GetChildNode("service_pricing_policy_info") is null) { _explicitNullValueServicePricingPolicyInfo = default!; _explicitNullProperties?.Remove("service_pricing_policy_info"); }
+            else if (parseNode.GetChildNode("service_pricing_policy_info") is { } nullNodeServicePricingPolicyInfo && nullNodeServicePricingPolicyInfo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServicePricingPolicyInfo = null;
             if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
             else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("template_auto_archival_enabled") is null) { _explicitNullValueTemplateAutoArchivalEnabled = default!; _explicitNullProperties?.Remove("template_auto_archival_enabled"); }
@@ -308,6 +310,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string ServicePricingPolicy { get => _explicitNullValueServicePricingPolicy; set { _explicitNullValueServicePricingPolicy = value; AdditionalData?.Remove("service_pricing_policy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy"); else _explicitNullProperties?.Remove("service_pricing_policy"); } }
         private string _explicitNullValueServicePricingPolicy = default!;
 #endif
+        /// <summary>The service_pricing_policy_info property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty? ServicePricingPolicyInfo { get => _explicitNullValueServicePricingPolicyInfo; set { _explicitNullValueServicePricingPolicyInfo = value; AdditionalData?.Remove("service_pricing_policy_info"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy_info"); else _explicitNullProperties?.Remove("service_pricing_policy_info"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty? _explicitNullValueServicePricingPolicyInfo = default!;
+#nullable restore
+#else
+        public global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty ServicePricingPolicyInfo { get => _explicitNullValueServicePricingPolicyInfo; set { _explicitNullValueServicePricingPolicyInfo = value; AdditionalData?.Remove("service_pricing_policy_info"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy_info"); else _explicitNullProperties?.Remove("service_pricing_policy_info"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty _explicitNullValueServicePricingPolicyInfo = default!;
+#endif
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -360,7 +372,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(31)
+            return new Dictionary<string, Action<IParseNode>>(32)
             {
                 { "account_review_status", n => { AccountReviewStatus = n.GetStringValue(); } },
                 { "analytics", n => { Analytics = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountAnalyticsProperty>(global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountAnalyticsProperty.CreateFromDiscriminatorValue); } },
@@ -388,6 +400,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "primary_funding_id", n => { PrimaryFundingId = n.GetStringValue(); } },
                 { "purchase_order_number", n => { PurchaseOrderNumber = n.GetStringValue(); } },
                 { "service_pricing_policy", n => { ServicePricingPolicy = n.GetStringValue(); } },
+                { "service_pricing_policy_info", n => { ServicePricingPolicyInfo = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty>(global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty.CreateFromDiscriminatorValue); } },
                 { "status", n => { Status = n.GetStringValue(); } },
                 { "template_auto_archival_enabled", n => { TemplateAutoArchivalEnabled = n.GetBoolValue(); } },
                 { "timezone_id", n => { TimezoneId = n.GetStringValue(); } },
@@ -428,6 +441,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("primary_funding_id", PrimaryFundingId);
             writer.WriteStringValue("purchase_order_number", PurchaseOrderNumber);
             writer.WriteStringValue("service_pricing_policy", ServicePricingPolicy);
+            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.WhatsAppBusinessAccountServicePricingPolicyInfoProperty>("service_pricing_policy_info", ServicePricingPolicyInfo);
             writer.WriteStringValue("status", Status);
             writer.WriteBoolValue("template_auto_archival_enabled", TemplateAutoArchivalEnabled);
             writer.WriteStringValue("timezone_id", TimezoneId);

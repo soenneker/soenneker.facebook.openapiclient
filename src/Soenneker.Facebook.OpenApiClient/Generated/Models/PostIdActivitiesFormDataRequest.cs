@@ -25,6 +25,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("advertiser_tracking_enabled") is { } nullNodeAdvertiserTrackingEnabled && nullNodeAdvertiserTrackingEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdvertiserTrackingEnabled = null;
             if (parseNode.GetChildNode("anon_id") is null) { _explicitNullValueAnonId = default!; _explicitNullProperties?.Remove("anon_id"); }
             else if (parseNode.GetChildNode("anon_id") is { } nullNodeAnonId && nullNodeAnonId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AnonId = null;
+            if (parseNode.GetChildNode("anon_id_early_read") is null) { _explicitNullValueAnonIdEarlyRead = default!; _explicitNullProperties?.Remove("anon_id_early_read"); }
+            else if (parseNode.GetChildNode("anon_id_early_read") is { } nullNodeAnonIdEarlyRead && nullNodeAnonIdEarlyRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AnonIdEarlyRead = null;
             if (parseNode.GetChildNode("application_tracking_enabled") is null) { _explicitNullValueApplicationTrackingEnabled = default!; _explicitNullProperties?.Remove("application_tracking_enabled"); }
             else if (parseNode.GetChildNode("application_tracking_enabled") is { } nullNodeApplicationTrackingEnabled && nullNodeApplicationTrackingEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ApplicationTrackingEnabled = null;
             if (parseNode.GetChildNode("app_user_id") is null) { _explicitNullValueAppUserId = default!; _explicitNullProperties?.Remove("app_user_id"); }
@@ -160,6 +162,9 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string AnonId { get => _explicitNullValueAnonId; set { _explicitNullValueAnonId = value; AdditionalData?.Remove("anon_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("anon_id"); else _explicitNullProperties?.Remove("anon_id"); } }
         private string _explicitNullValueAnonId = default!;
 #endif
+        /// <summary>The anon_id_early_read property</summary>
+        public bool? AnonIdEarlyRead { get => _explicitNullValueAnonIdEarlyRead; set { _explicitNullValueAnonIdEarlyRead = value; AdditionalData?.Remove("anon_id_early_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("anon_id_early_read"); else _explicitNullProperties?.Remove("anon_id_early_read"); } }
+        private bool? _explicitNullValueAnonIdEarlyRead = default!;
         /// <summary>The application_tracking_enabled property</summary>
         public bool? ApplicationTrackingEnabled { get => _explicitNullValueApplicationTrackingEnabled; set { _explicitNullValueApplicationTrackingEnabled = value; AdditionalData?.Remove("application_tracking_enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("application_tracking_enabled"); else _explicitNullProperties?.Remove("application_tracking_enabled"); } }
         private bool? _explicitNullValueApplicationTrackingEnabled = default!;
@@ -540,12 +545,13 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(53)
+            return new Dictionary<string, Action<IParseNode>>(54)
             {
                 { "add_to_messaging_customer_base_for_whatsapp", n => { AddToMessagingCustomerBaseForWhatsapp = n.GetStringValue(); } },
                 { "advertiser_id", n => { AdvertiserId = n.GetStringValue(); } },
                 { "advertiser_tracking_enabled", n => { AdvertiserTrackingEnabled = n.GetBoolValue(); } },
                 { "anon_id", n => { AnonId = n.GetStringValue(); } },
+                { "anon_id_early_read", n => { AnonIdEarlyRead = n.GetBoolValue(); } },
                 { "app_user_id", n => { AppUserId = n.GetStringValue(); } },
                 { "application_tracking_enabled", n => { ApplicationTrackingEnabled = n.GetBoolValue(); } },
                 { "attribution", n => { Attribution = n.GetStringValue(); } },
@@ -608,6 +614,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("advertiser_id", AdvertiserId);
             writer.WriteBoolValue("advertiser_tracking_enabled", AdvertiserTrackingEnabled);
             writer.WriteStringValue("anon_id", AnonId);
+            writer.WriteBoolValue("anon_id_early_read", AnonIdEarlyRead);
             writer.WriteBoolValue("application_tracking_enabled", ApplicationTrackingEnabled);
             writer.WriteStringValue("app_user_id", AppUserId);
             writer.WriteStringValue("attribution", Attribution);

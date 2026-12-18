@@ -22,7 +22,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AdsetsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adsets{?after*,before*,date_preset*,effective_status*,fields*,is_completed*,limit*,time_range*,updated_since*}", pathParameters)
+        public AdsetsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adsets{?ad_draft_id*,after*,before*,comparison_time_ranges*,date_preset*,effective_status*,fields*,filtering*,include_drafts*,is_completed*,limit*,sort*,summary*,time_range*,updated_since*,use_employee_draft*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AdsetsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adsets{?after*,before*,date_preset*,effective_status*,fields*,is_completed*,limit*,time_range*,updated_since*}", rawUrl)
+        public AdsetsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/adsets{?ad_draft_id*,after*,before*,comparison_time_ranges*,date_preset*,effective_status*,fields*,filtering*,include_drafts*,is_completed*,limit*,sort*,summary*,time_range*,updated_since*,use_employee_draft*}", rawUrl)
         {
         }
         /// <returns>A <see cref="global::Soenneker.Facebook.OpenApiClient.Models.GetIdAdsets200Response"/></returns>
@@ -124,6 +124,10 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
         public partial class AdsetsRequestBuilderGetQueryParameters 
         #pragma warning restore CS1591
         {
+            #pragma warning disable CS1591
+            [QueryParameter("ad_draft_id")]
+            public long? AdDraftId { get; set; }
+            #pragma warning restore CS1591
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
@@ -148,6 +152,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
             #pragma warning disable CS1591
             [QueryParameter("before")]
             public string Before { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("comparison_time_ranges")]
+            public string? ComparisonTimeRanges { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("comparison_time_ranges")]
+            public string ComparisonTimeRanges { get; set; }
             #pragma warning restore CS1591
 #endif
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -189,6 +206,23 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
             public string Fields { get; set; }
             #pragma warning restore CS1591
 #endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("filtering")]
+            public string? Filtering { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("filtering")]
+            public string Filtering { get; set; }
+            #pragma warning restore CS1591
+#endif
+            #pragma warning disable CS1591
+            [QueryParameter("include_drafts")]
+            public bool? IncludeDrafts { get; set; }
+            #pragma warning restore CS1591
             #pragma warning disable CS1591
             [QueryParameter("is_completed")]
             public bool? IsCompleted { get; set; }
@@ -197,6 +231,32 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
             [QueryParameter("limit")]
             public int? Limit { get; set; }
             #pragma warning restore CS1591
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("sort")]
+            public string? Sort { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("sort")]
+            public string Sort { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("summary")]
+            public string? Summary { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("summary")]
+            public string Summary { get; set; }
+            #pragma warning restore CS1591
+#endif
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
@@ -213,6 +273,10 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Adsets
             #pragma warning disable CS1591
             [QueryParameter("updated_since")]
             public long? UpdatedSince { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("use_employee_draft")]
+            public bool? UseEmployeeDraft { get; set; }
             #pragma warning restore CS1591
         }
     }

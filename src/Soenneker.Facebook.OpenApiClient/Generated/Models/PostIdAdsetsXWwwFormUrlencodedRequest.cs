@@ -77,6 +77,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("execution_options") is { } nullNodeExecutionOptions && nullNodeExecutionOptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExecutionOptions = null;
             if (parseNode.GetChildNode("existing_customer_budget_percentage") is null) { _explicitNullValueExistingCustomerBudgetPercentage = default!; _explicitNullProperties?.Remove("existing_customer_budget_percentage"); }
             else if (parseNode.GetChildNode("existing_customer_budget_percentage") is { } nullNodeExistingCustomerBudgetPercentage && nullNodeExistingCustomerBudgetPercentage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExistingCustomerBudgetPercentage = null;
+            if (parseNode.GetChildNode("fields") is null) { _explicitNullValueFields = default!; _explicitNullProperties?.Remove("fields"); }
+            else if (parseNode.GetChildNode("fields") is { } nullNodeFields && nullNodeFields.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Fields = null;
             if (parseNode.GetChildNode("frequency_control_specs") is null) { _explicitNullValueFrequencyControlSpecs = default!; _explicitNullProperties?.Remove("frequency_control_specs"); }
             else if (parseNode.GetChildNode("frequency_control_specs") is { } nullNodeFrequencyControlSpecs && nullNodeFrequencyControlSpecs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FrequencyControlSpecs = null;
             if (parseNode.GetChildNode("full_funnel_exploration_mode") is null) { _explicitNullValueFullFunnelExplorationMode = default!; _explicitNullProperties?.Remove("full_funnel_exploration_mode"); }
@@ -369,6 +371,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The existing_customer_budget_percentage property</summary>
         public long? ExistingCustomerBudgetPercentage { get => _explicitNullValueExistingCustomerBudgetPercentage; set { _explicitNullValueExistingCustomerBudgetPercentage = value; AdditionalData?.Remove("existing_customer_budget_percentage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("existing_customer_budget_percentage"); else _explicitNullProperties?.Remove("existing_customer_budget_percentage"); } }
         private long? _explicitNullValueExistingCustomerBudgetPercentage = default!;
+        /// <summary>The fields property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Fields { get => _explicitNullValueFields; set { _explicitNullValueFields = value; AdditionalData?.Remove("fields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fields"); else _explicitNullProperties?.Remove("fields"); } }
+        private string? _explicitNullValueFields = default!;
+#nullable restore
+#else
+        public string Fields { get => _explicitNullValueFields; set { _explicitNullValueFields = value; AdditionalData?.Remove("fields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fields"); else _explicitNullProperties?.Remove("fields"); } }
+        private string _explicitNullValueFields = default!;
+#endif
         /// <summary>A JSON-encoded value.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -640,7 +652,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(73)
+            return new Dictionary<string, Action<IParseNode>>(74)
             {
                 { "ad_set_goal", n => { AdSetGoal = n.GetStringValue(); } },
                 { "adlabels", n => { Adlabels = n.GetStringValue(); } },
@@ -672,6 +684,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "end_time", n => { EndTime = n.GetDateTimeOffsetValue(); } },
                 { "execution_options", n => { ExecutionOptions = n.GetStringValue(); } },
                 { "existing_customer_budget_percentage", n => { ExistingCustomerBudgetPercentage = n.GetLongValue(); } },
+                { "fields", n => { Fields = n.GetStringValue(); } },
                 { "frequency_control_specs", n => { FrequencyControlSpecs = n.GetStringValue(); } },
                 { "full_funnel_exploration_mode", n => { var parsed = n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.AdaccountadsetsFullFunnelExplorationModeEnumParam>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueFullFunnelExplorationMode = default; _explicitNullProperties?.Remove("full_funnel_exploration_mode"); AdditionalData["full_funnel_exploration_mode"] = unknown; } else { FullFunnelExplorationMode = parsed; AdditionalData.Remove("full_funnel_exploration_mode"); } } },
                 { "is_ba_skip_delayed_eligible", n => { IsBaSkipDelayedEligible = n.GetBoolValue(); } },
@@ -754,6 +767,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("end_time", EndTime);
             writer.WriteStringValue("execution_options", ExecutionOptions);
             writer.WriteLongValue("existing_customer_budget_percentage", ExistingCustomerBudgetPercentage);
+            writer.WriteStringValue("fields", Fields);
             writer.WriteStringValue("frequency_control_specs", FrequencyControlSpecs);
             writer.WriteEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.AdaccountadsetsFullFunnelExplorationModeEnumParam>("full_funnel_exploration_mode", FullFunnelExplorationMode);
             writer.WriteBoolValue("is_ba_skip_delayed_eligible", IsBaSkipDelayedEligible);

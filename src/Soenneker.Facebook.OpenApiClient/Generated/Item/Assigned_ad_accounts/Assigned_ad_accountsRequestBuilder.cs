@@ -22,7 +22,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Assigned_ad_accounts
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public Assigned_ad_accountsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/assigned_ad_accounts{?after*,before*,fields*,filtering*,limit*,summary*}", pathParameters)
+        public Assigned_ad_accountsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/assigned_ad_accounts{?after*,before*,date_format*,fields*,filtering*,limit*,sort*,summary*,timezone*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Assigned_ad_accounts
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public Assigned_ad_accountsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/assigned_ad_accounts{?after*,before*,fields*,filtering*,limit*,summary*}", rawUrl)
+        public Assigned_ad_accountsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/assigned_ad_accounts{?after*,before*,date_format*,fields*,filtering*,limit*,sort*,summary*,timezone*}", rawUrl)
         {
         }
         /// <returns>A <see cref="global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200Response"/></returns>
@@ -112,6 +112,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Assigned_ad_accounts
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
+            [QueryParameter("date_format")]
+            public string? DateFormat { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("date_format")]
+            public string DateFormat { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
             [QueryParameter("fields")]
             public string? Fields { get; set; }
             #pragma warning restore CS1591
@@ -142,6 +155,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Assigned_ad_accounts
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
+            [QueryParameter("sort")]
+            public string? Sort { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("sort")]
+            public string Sort { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
             [QueryParameter("summary")]
             public string? Summary { get; set; }
             #pragma warning restore CS1591
@@ -150,6 +176,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Assigned_ad_accounts
             #pragma warning disable CS1591
             [QueryParameter("summary")]
             public string Summary { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("timezone")]
+            public string? Timezone { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("timezone")]
+            public string Timezone { get; set; }
             #pragma warning restore CS1591
 #endif
         }

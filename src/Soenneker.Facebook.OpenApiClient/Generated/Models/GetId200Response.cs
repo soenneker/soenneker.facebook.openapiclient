@@ -134,6 +134,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("additional_info") is { } nullNodeAdditionalInfo && nullNodeAdditionalInfo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalInfo = null;
             if (parseNode.GetChildNode("additional_urls") is null) { _explicitNullValueAdditionalUrls = default!; _explicitNullProperties?.Remove("additional_urls"); }
             else if (parseNode.GetChildNode("additional_urls") is { } nullNodeAdditionalUrls && nullNodeAdditionalUrls.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalUrls = null;
+            if (parseNode.GetChildNode("additional_utm_params") is null) { _explicitNullValueAdditionalUtmParams = default!; _explicitNullProperties?.Remove("additional_utm_params"); }
+            else if (parseNode.GetChildNode("additional_utm_params") is { } nullNodeAdditionalUtmParams && nullNodeAdditionalUtmParams.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalUtmParams = null;
             if (parseNode.GetChildNode("additional_variant_attributes") is null) { _explicitNullValueAdditionalVariantAttributes = default!; _explicitNullProperties?.Remove("additional_variant_attributes"); }
             else if (parseNode.GetChildNode("additional_variant_attributes") is { } nullNodeAdditionalVariantAttributes && nullNodeAdditionalVariantAttributes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalVariantAttributes = null;
             if (parseNode.GetChildNode("add_overlays_opt_in_status") is null) { _explicitNullValueAddOverlaysOptInStatus = default!; _explicitNullProperties?.Remove("add_overlays_opt_in_status"); }
@@ -754,8 +756,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("business_vertical") is { } nullNodeBusinessVertical && nullNodeBusinessVertical.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BusinessVertical = null;
             if (parseNode.GetChildNode("business_zip") is null) { _explicitNullValueBusinessZip = default!; _explicitNullProperties?.Remove("business_zip"); }
             else if (parseNode.GetChildNode("business_zip") is { } nullNodeBusinessZip && nullNodeBusinessZip.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BusinessZip = null;
-            if (parseNode.GetChildNode("buyer_details") is null) { _explicitNullValueBuyerDetails = default!; _explicitNullProperties?.Remove("buyer_details"); }
-            else if (parseNode.GetChildNode("buyer_details") is { } nullNodeBuyerDetails && nullNodeBuyerDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BuyerDetails = null;
             if (parseNode.GetChildNode("buying_type") is null) { _explicitNullValueBuyingType = default!; _explicitNullProperties?.Remove("buying_type"); }
             else if (parseNode.GetChildNode("buying_type") is { } nullNodeBuyingType && nullNodeBuyingType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BuyingType = null;
             if (parseNode.GetChildNode("cadence") is null) { _explicitNullValueCadence = default!; _explicitNullProperties?.Remove("cadence"); }
@@ -1064,8 +1064,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("contact_last_name") is { } nullNodeContactLastName && nullNodeContactLastName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactLastName = null;
             if (parseNode.GetChildNode("container_effect_enum") is null) { _explicitNullValueContainerEffectEnum = default!; _explicitNullProperties?.Remove("container_effect_enum"); }
             else if (parseNode.GetChildNode("container_effect_enum") is { } nullNodeContainerEffectEnum && nullNodeContainerEffectEnum.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContainerEffectEnum = null;
-            if (parseNode.GetChildNode("contains_bopis_items") is null) { _explicitNullValueContainsBopisItems = default!; _explicitNullProperties?.Remove("contains_bopis_items"); }
-            else if (parseNode.GetChildNode("contains_bopis_items") is { } nullNodeContainsBopisItems && nullNodeContainsBopisItems.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContainsBopisItems = null;
             if (parseNode.GetChildNode("content_category") is null) { _explicitNullValueContentCategory = default!; _explicitNullProperties?.Remove("content_category"); }
             else if (parseNode.GetChildNode("content_category") is { } nullNodeContentCategory && nullNodeContentCategory.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContentCategory = null;
             if (parseNode.GetChildNode("content_delivery_deadline") is null) { _explicitNullValueContentDeliveryDeadline = default!; _explicitNullProperties?.Remove("content_delivery_deadline"); }
@@ -1660,8 +1658,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("estimated_ad_budget") is { } nullNodeEstimatedAdBudget && nullNodeEstimatedAdBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EstimatedAdBudget = null;
             if (parseNode.GetChildNode("estimated_custom_audience_size") is null) { _explicitNullValueEstimatedCustomAudienceSize = default!; _explicitNullProperties?.Remove("estimated_custom_audience_size"); }
             else if (parseNode.GetChildNode("estimated_custom_audience_size") is { } nullNodeEstimatedCustomAudienceSize && nullNodeEstimatedCustomAudienceSize.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EstimatedCustomAudienceSize = null;
-            if (parseNode.GetChildNode("estimated_payment_details") is null) { _explicitNullValueEstimatedPaymentDetails = default!; _explicitNullProperties?.Remove("estimated_payment_details"); }
-            else if (parseNode.GetChildNode("estimated_payment_details") is { } nullNodeEstimatedPaymentDetails && nullNodeEstimatedPaymentDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EstimatedPaymentDetails = null;
             if (parseNode.GetChildNode("estimated_reach") is null) { _explicitNullValueEstimatedReach = default!; _explicitNullProperties?.Remove("estimated_reach"); }
             else if (parseNode.GetChildNode("estimated_reach") is { } nullNodeEstimatedReach && nullNodeEstimatedReach.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EstimatedReach = null;
             if (parseNode.GetChildNode("evaluation_spec") is null) { _explicitNullValueEvaluationSpec = default!; _explicitNullProperties?.Remove("evaluation_spec"); }
@@ -2556,8 +2552,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_from_page_post") is { } nullNodeIsFromPagePost && nullNodeIsFromPagePost.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsFromPagePost = null;
             if (parseNode.GetChildNode("is_gifted_subscription") is null) { _explicitNullValueIsGiftedSubscription = default!; _explicitNullProperties?.Remove("is_gifted_subscription"); }
             else if (parseNode.GetChildNode("is_gifted_subscription") is { } nullNodeIsGiftedSubscription && nullNodeIsGiftedSubscription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsGiftedSubscription = null;
-            if (parseNode.GetChildNode("is_group_buy") is null) { _explicitNullValueIsGroupBuy = default!; _explicitNullProperties?.Remove("is_group_buy"); }
-            else if (parseNode.GetChildNode("is_group_buy") is { } nullNodeIsGroupBuy && nullNodeIsGroupBuy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsGroupBuy = null;
             if (parseNode.GetChildNode("is_grouping_disabled") is null) { _explicitNullValueIsGroupingDisabled = default!; _explicitNullProperties?.Remove("is_grouping_disabled"); }
             else if (parseNode.GetChildNode("is_grouping_disabled") is { } nullNodeIsGroupingDisabled && nullNodeIsGroupingDisabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsGroupingDisabled = null;
             if (parseNode.GetChildNode("is_guest_user") is null) { _explicitNullValueIsGuestUser = default!; _explicitNullProperties?.Remove("is_guest_user"); }
@@ -2650,6 +2644,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_popular") is { } nullNodeIsPopular && nullNodeIsPopular.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPopular = null;
             if (parseNode.GetChildNode("is_prepay_account") is null) { _explicitNullValueIsPrepayAccount = default!; _explicitNullProperties?.Remove("is_prepay_account"); }
             else if (parseNode.GetChildNode("is_prepay_account") is { } nullNodeIsPrepayAccount && nullNodeIsPrepayAccount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPrepayAccount = null;
+            if (parseNode.GetChildNode("is_previously_messaged") is null) { _explicitNullValueIsPreviouslyMessaged = default!; _explicitNullProperties?.Remove("is_previously_messaged"); }
+            else if (parseNode.GetChildNode("is_previously_messaged") is { } nullNodeIsPreviouslyMessaged && nullNodeIsPreviouslyMessaged.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPreviouslyMessaged = null;
             if (parseNode.GetChildNode("is_primary") is null) { _explicitNullValueIsPrimary = default!; _explicitNullProperties?.Remove("is_primary"); }
             else if (parseNode.GetChildNode("is_primary") is { } nullNodeIsPrimary && nullNodeIsPrimary.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPrimary = null;
             if (parseNode.GetChildNode("is_private") is null) { _explicitNullValueIsPrivate = default!; _explicitNullProperties?.Remove("is_private"); }
@@ -2706,8 +2702,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_test") is { } nullNodeIsTest && nullNodeIsTest.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsTest = null;
             if (parseNode.GetChildNode("is_test_merchant") is null) { _explicitNullValueIsTestMerchant = default!; _explicitNullProperties?.Remove("is_test_merchant"); }
             else if (parseNode.GetChildNode("is_test_merchant") is { } nullNodeIsTestMerchant && nullNodeIsTestMerchant.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsTestMerchant = null;
-            if (parseNode.GetChildNode("is_test_order") is null) { _explicitNullValueIsTestOrder = default!; _explicitNullProperties?.Remove("is_test_order"); }
-            else if (parseNode.GetChildNode("is_test_order") is { } nullNodeIsTestOrder && nullNodeIsTestOrder.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsTestOrder = null;
             if (parseNode.GetChildNode("is_track_android_app_uninstall_supported") is null) { _explicitNullValueIsTrackAndroidAppUninstallSupported = default!; _explicitNullProperties?.Remove("is_track_android_app_uninstall_supported"); }
             else if (parseNode.GetChildNode("is_track_android_app_uninstall_supported") is { } nullNodeIsTrackAndroidAppUninstallSupported && nullNodeIsTrackAndroidAppUninstallSupported.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsTrackAndroidAppUninstallSupported = null;
             if (parseNode.GetChildNode("is_track_ios_app_uninstall_supported") is null) { _explicitNullValueIsTrackIosAppUninstallSupported = default!; _explicitNullProperties?.Remove("is_track_ios_app_uninstall_supported"); }
@@ -2808,8 +2802,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("last_report_snapshot_time") is { } nullNodeLastReportSnapshotTime && nullNodeLastReportSnapshotTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastReportSnapshotTime = null;
             if (parseNode.GetChildNode("last_shared_report_expiration") is null) { _explicitNullValueLastSharedReportExpiration = default!; _explicitNullProperties?.Remove("last_shared_report_expiration"); }
             else if (parseNode.GetChildNode("last_shared_report_expiration") is { } nullNodeLastSharedReportExpiration && nullNodeLastSharedReportExpiration.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastSharedReportExpiration = null;
-            if (parseNode.GetChildNode("last_updated") is null) { _explicitNullValueLastUpdated = default!; _explicitNullProperties?.Remove("last_updated"); }
-            else if (parseNode.GetChildNode("last_updated") is { } nullNodeLastUpdated && nullNodeLastUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastUpdated = null;
             if (parseNode.GetChildNode("last_updated_by") is null) { _explicitNullValueLastUpdatedBy = default!; _explicitNullProperties?.Remove("last_updated_by"); }
             else if (parseNode.GetChildNode("last_updated_by") is { } nullNodeLastUpdatedBy && nullNodeLastUpdatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastUpdatedBy = null;
             if (parseNode.GetChildNode("last_updated_by_app_id") is null) { _explicitNullValueLastUpdatedByAppId = default!; _explicitNullProperties?.Remove("last_updated_by_app_id"); }
@@ -3150,8 +3142,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("merchant_categories") is { } nullNodeMerchantCategories && nullNodeMerchantCategories.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MerchantCategories = null;
             if (parseNode.GetChildNode("merchant_id") is null) { _explicitNullValueMerchantId = default!; _explicitNullProperties?.Remove("merchant_id"); }
             else if (parseNode.GetChildNode("merchant_id") is { } nullNodeMerchantId && nullNodeMerchantId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MerchantId = null;
-            if (parseNode.GetChildNode("merchant_order_id") is null) { _explicitNullValueMerchantOrderId = default!; _explicitNullProperties?.Remove("merchant_order_id"); }
-            else if (parseNode.GetChildNode("merchant_order_id") is { } nullNodeMerchantOrderId && nullNodeMerchantOrderId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MerchantOrderId = null;
             if (parseNode.GetChildNode("merchant_page") is null) { _explicitNullValueMerchantPage = default!; _explicitNullProperties?.Remove("merchant_page"); }
             else if (parseNode.GetChildNode("merchant_page") is { } nullNodeMerchantPage && nullNodeMerchantPage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MerchantPage = null;
             if (parseNode.GetChildNode("merchant_review_status") is null) { _explicitNullValueMerchantReviewStatus = default!; _explicitNullProperties?.Remove("merchant_review_status"); }
@@ -3448,8 +3438,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("ordering_index") is { } nullNodeOrderingIndex && nullNodeOrderingIndex.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrderingIndex = null;
             if (parseNode.GetChildNode("ordering_info") is null) { _explicitNullValueOrderingInfo = default!; _explicitNullProperties?.Remove("ordering_info"); }
             else if (parseNode.GetChildNode("ordering_info") is { } nullNodeOrderingInfo && nullNodeOrderingInfo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrderingInfo = null;
-            if (parseNode.GetChildNode("order_status") is null) { _explicitNullValueOrderStatus = default!; _explicitNullProperties?.Remove("order_status"); }
-            else if (parseNode.GetChildNode("order_status") is { } nullNodeOrderStatus && nullNodeOrderStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrderStatus = null;
             if (parseNode.GetChildNode("org_ad_account_count") is null) { _explicitNullValueOrgAdAccountCount = default!; _explicitNullProperties?.Remove("org_ad_account_count"); }
             else if (parseNode.GetChildNode("org_ad_account_count") is { } nullNodeOrgAdAccountCount && nullNodeOrgAdAccountCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrgAdAccountCount = null;
             if (parseNode.GetChildNode("organic_leads_count") is null) { _explicitNullValueOrganicLeadsCount = default!; _explicitNullProperties?.Remove("organic_leads_count"); }
@@ -4358,8 +4346,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("selected_page_section") is { } nullNodeSelectedPageSection && nullNodeSelectedPageSection.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedPageSection = null;
             if (parseNode.GetChildNode("selected_power_editor_pane") is null) { _explicitNullValueSelectedPowerEditorPane = default!; _explicitNullProperties?.Remove("selected_power_editor_pane"); }
             else if (parseNode.GetChildNode("selected_power_editor_pane") is { } nullNodeSelectedPowerEditorPane && nullNodeSelectedPowerEditorPane.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedPowerEditorPane = null;
-            if (parseNode.GetChildNode("selected_shipping_option") is null) { _explicitNullValueSelectedShippingOption = default!; _explicitNullProperties?.Remove("selected_shipping_option"); }
-            else if (parseNode.GetChildNode("selected_shipping_option") is { } nullNodeSelectedShippingOption && nullNodeSelectedShippingOption.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedShippingOption = null;
             if (parseNode.GetChildNode("selected_stat_range") is null) { _explicitNullValueSelectedStatRange = default!; _explicitNullProperties?.Remove("selected_stat_range"); }
             else if (parseNode.GetChildNode("selected_stat_range") is { } nullNodeSelectedStatRange && nullNodeSelectedStatRange.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedStatRange = null;
             if (parseNode.GetChildNode("seller_id") is null) { _explicitNullValueSellerId = default!; _explicitNullProperties?.Remove("seller_id"); }
@@ -4400,6 +4386,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("server_ip_whitelist") is { } nullNodeServerIpWhitelist && nullNodeServerIpWhitelist.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServerIpWhitelist = null;
             if (parseNode.GetChildNode("service_pricing_policy") is null) { _explicitNullValueServicePricingPolicy = default!; _explicitNullProperties?.Remove("service_pricing_policy"); }
             else if (parseNode.GetChildNode("service_pricing_policy") is { } nullNodeServicePricingPolicy && nullNodeServicePricingPolicy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServicePricingPolicy = null;
+            if (parseNode.GetChildNode("service_pricing_policy_info") is null) { _explicitNullValueServicePricingPolicyInfo = default!; _explicitNullProperties?.Remove("service_pricing_policy_info"); }
+            else if (parseNode.GetChildNode("service_pricing_policy_info") is { } nullNodeServicePricingPolicyInfo && nullNodeServicePricingPolicyInfo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServicePricingPolicyInfo = null;
             if (parseNode.GetChildNode("session_timeout_interval") is null) { _explicitNullValueSessionTimeoutInterval = default!; _explicitNullProperties?.Remove("session_timeout_interval"); }
             else if (parseNode.GetChildNode("session_timeout_interval") is { } nullNodeSessionTimeoutInterval && nullNodeSessionTimeoutInterval.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SessionTimeoutInterval = null;
             if (parseNode.GetChildNode("session_type") is null) { _explicitNullValueSessionType = default!; _explicitNullProperties?.Remove("session_type"); }
@@ -4436,10 +4424,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("shares_count") is { } nullNodeSharesCount && nullNodeSharesCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SharesCount = null;
             if (parseNode.GetChildNode("sharing_status") is null) { _explicitNullValueSharingStatus = default!; _explicitNullProperties?.Remove("sharing_status"); }
             else if (parseNode.GetChildNode("sharing_status") is { } nullNodeSharingStatus && nullNodeSharingStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SharingStatus = null;
-            if (parseNode.GetChildNode("ship_by_date") is null) { _explicitNullValueShipByDate = default!; _explicitNullProperties?.Remove("ship_by_date"); }
-            else if (parseNode.GetChildNode("ship_by_date") is { } nullNodeShipByDate && nullNodeShipByDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShipByDate = null;
-            if (parseNode.GetChildNode("shipping_address") is null) { _explicitNullValueShippingAddress = default!; _explicitNullProperties?.Remove("shipping_address"); }
-            else if (parseNode.GetChildNode("shipping_address") is { } nullNodeShippingAddress && nullNodeShippingAddress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShippingAddress = null;
             if (parseNode.GetChildNode("shipping_weight_unit") is null) { _explicitNullValueShippingWeightUnit = default!; _explicitNullProperties?.Remove("shipping_weight_unit"); }
             else if (parseNode.GetChildNode("shipping_weight_unit") is { } nullNodeShippingWeightUnit && nullNodeShippingWeightUnit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShippingWeightUnit = null;
             if (parseNode.GetChildNode("shipping_weight_value") is null) { _explicitNullValueShippingWeightValue = default!; _explicitNullProperties?.Remove("shipping_weight_value"); }
@@ -5827,6 +5811,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
 #else
         public List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUrlsItem> AdditionalUrls { get => _explicitNullValueAdditionalUrls; set { _explicitNullValueAdditionalUrls = value; AdditionalData?.Remove("additional_urls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additional_urls"); else _explicitNullProperties?.Remove("additional_urls"); } }
         private List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUrlsItem> _explicitNullValueAdditionalUrls = default!;
+#endif
+        /// <summary>The additional_utm_params property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem>? AdditionalUtmParams { get => _explicitNullValueAdditionalUtmParams; set { _explicitNullValueAdditionalUtmParams = value; AdditionalData?.Remove("additional_utm_params"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additional_utm_params"); else _explicitNullProperties?.Remove("additional_utm_params"); } }
+        private List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem>? _explicitNullValueAdditionalUtmParams = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem> AdditionalUtmParams { get => _explicitNullValueAdditionalUtmParams; set { _explicitNullValueAdditionalUtmParams = value; AdditionalData?.Remove("additional_utm_params"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additional_utm_params"); else _explicitNullProperties?.Remove("additional_utm_params"); } }
+        private List<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem> _explicitNullValueAdditionalUtmParams = default!;
 #endif
         /// <summary>The additional_variant_attributes property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -8501,16 +8495,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string BusinessZip { get => _explicitNullValueBusinessZip; set { _explicitNullValueBusinessZip = value; AdditionalData?.Remove("business_zip"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("business_zip"); else _explicitNullProperties?.Remove("business_zip"); } }
         private string _explicitNullValueBusinessZip = default!;
 #endif
-        /// <summary>The buyer_details property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails? BuyerDetails { get => _explicitNullValueBuyerDetails; set { _explicitNullValueBuyerDetails = value; AdditionalData?.Remove("buyer_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buyer_details"); else _explicitNullProperties?.Remove("buyer_details"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails? _explicitNullValueBuyerDetails = default!;
-#nullable restore
-#else
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails BuyerDetails { get => _explicitNullValueBuyerDetails; set { _explicitNullValueBuyerDetails = value; AdditionalData?.Remove("buyer_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buyer_details"); else _explicitNullProperties?.Remove("buyer_details"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails _explicitNullValueBuyerDetails = default!;
-#endif
         /// <summary>The buying_type property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -9771,9 +9755,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The container_effect_enum property</summary>
         public long? ContainerEffectEnum { get => _explicitNullValueContainerEffectEnum; set { _explicitNullValueContainerEffectEnum = value; AdditionalData?.Remove("container_effect_enum"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("container_effect_enum"); else _explicitNullProperties?.Remove("container_effect_enum"); } }
         private long? _explicitNullValueContainerEffectEnum = default!;
-        /// <summary>The contains_bopis_items property</summary>
-        public bool? ContainsBopisItems { get => _explicitNullValueContainsBopisItems; set { _explicitNullValueContainsBopisItems = value; AdditionalData?.Remove("contains_bopis_items"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contains_bopis_items"); else _explicitNullProperties?.Remove("contains_bopis_items"); } }
-        private bool? _explicitNullValueContainsBopisItems = default!;
         /// <summary>The content_category property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -10103,15 +10084,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         private string _explicitNullValueCreateCtaStickerOptInStatus = default!;
 #endif
         /// <summary>The created property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Created { get => _explicitNullValueCreated; set { _explicitNullValueCreated = value; AdditionalData?.Remove("created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("created"); else _explicitNullProperties?.Remove("created"); } }
-        private string? _explicitNullValueCreated = default!;
-#nullable restore
-#else
-        public string Created { get => _explicitNullValueCreated; set { _explicitNullValueCreated = value; AdditionalData?.Remove("created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("created"); else _explicitNullProperties?.Remove("created"); } }
-        private string _explicitNullValueCreated = default!;
-#endif
+        public DateTimeOffset? Created { get => _explicitNullValueCreated; set { _explicitNullValueCreated = value; AdditionalData?.Remove("created"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("created"); else _explicitNullProperties?.Remove("created"); } }
+        private DateTimeOffset? _explicitNullValueCreated = default!;
         /// <summary>The created_by property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -12275,16 +12249,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The estimated_custom_audience_size property</summary>
         public long? EstimatedCustomAudienceSize { get => _explicitNullValueEstimatedCustomAudienceSize; set { _explicitNullValueEstimatedCustomAudienceSize = value; AdditionalData?.Remove("estimated_custom_audience_size"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("estimated_custom_audience_size"); else _explicitNullProperties?.Remove("estimated_custom_audience_size"); } }
         private long? _explicitNullValueEstimatedCustomAudienceSize = default!;
-        /// <summary>The estimated_payment_details property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails? EstimatedPaymentDetails { get => _explicitNullValueEstimatedPaymentDetails; set { _explicitNullValueEstimatedPaymentDetails = value; AdditionalData?.Remove("estimated_payment_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("estimated_payment_details"); else _explicitNullProperties?.Remove("estimated_payment_details"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails? _explicitNullValueEstimatedPaymentDetails = default!;
-#nullable restore
-#else
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails EstimatedPaymentDetails { get => _explicitNullValueEstimatedPaymentDetails; set { _explicitNullValueEstimatedPaymentDetails = value; AdditionalData?.Remove("estimated_payment_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("estimated_payment_details"); else _explicitNullProperties?.Remove("estimated_payment_details"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails _explicitNullValueEstimatedPaymentDetails = default!;
-#endif
         /// <summary>The estimated_reach property</summary>
         public long? EstimatedReach { get => _explicitNullValueEstimatedReach; set { _explicitNullValueEstimatedReach = value; AdditionalData?.Remove("estimated_reach"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("estimated_reach"); else _explicitNullProperties?.Remove("estimated_reach"); } }
         private long? _explicitNullValueEstimatedReach = default!;
@@ -15320,9 +15284,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The is_gifted_subscription property</summary>
         public bool? IsGiftedSubscription { get => _explicitNullValueIsGiftedSubscription; set { _explicitNullValueIsGiftedSubscription = value; AdditionalData?.Remove("is_gifted_subscription"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_gifted_subscription"); else _explicitNullProperties?.Remove("is_gifted_subscription"); } }
         private bool? _explicitNullValueIsGiftedSubscription = default!;
-        /// <summary>The is_group_buy property</summary>
-        public bool? IsGroupBuy { get => _explicitNullValueIsGroupBuy; set { _explicitNullValueIsGroupBuy = value; AdditionalData?.Remove("is_group_buy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_group_buy"); else _explicitNullProperties?.Remove("is_group_buy"); } }
-        private bool? _explicitNullValueIsGroupBuy = default!;
         /// <summary>The is_grouping_disabled property</summary>
         public bool? IsGroupingDisabled { get => _explicitNullValueIsGroupingDisabled; set { _explicitNullValueIsGroupingDisabled = value; AdditionalData?.Remove("is_grouping_disabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_grouping_disabled"); else _explicitNullProperties?.Remove("is_grouping_disabled"); } }
         private bool? _explicitNullValueIsGroupingDisabled = default!;
@@ -15461,6 +15422,9 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The is_prepay_account property</summary>
         public bool? IsPrepayAccount { get => _explicitNullValueIsPrepayAccount; set { _explicitNullValueIsPrepayAccount = value; AdditionalData?.Remove("is_prepay_account"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_prepay_account"); else _explicitNullProperties?.Remove("is_prepay_account"); } }
         private bool? _explicitNullValueIsPrepayAccount = default!;
+        /// <summary>The is_previously_messaged property</summary>
+        public bool? IsPreviouslyMessaged { get => _explicitNullValueIsPreviouslyMessaged; set { _explicitNullValueIsPreviouslyMessaged = value; AdditionalData?.Remove("is_previously_messaged"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_previously_messaged"); else _explicitNullProperties?.Remove("is_previously_messaged"); } }
+        private bool? _explicitNullValueIsPreviouslyMessaged = default!;
         /// <summary>The is_primary property</summary>
         public bool? IsPrimary { get => _explicitNullValueIsPrimary; set { _explicitNullValueIsPrimary = value; AdditionalData?.Remove("is_primary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_primary"); else _explicitNullProperties?.Remove("is_primary"); } }
         private bool? _explicitNullValueIsPrimary = default!;
@@ -15566,9 +15530,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The is_test_merchant property</summary>
         public bool? IsTestMerchant { get => _explicitNullValueIsTestMerchant; set { _explicitNullValueIsTestMerchant = value; AdditionalData?.Remove("is_test_merchant"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_test_merchant"); else _explicitNullProperties?.Remove("is_test_merchant"); } }
         private bool? _explicitNullValueIsTestMerchant = default!;
-        /// <summary>The is_test_order property</summary>
-        public bool? IsTestOrder { get => _explicitNullValueIsTestOrder; set { _explicitNullValueIsTestOrder = value; AdditionalData?.Remove("is_test_order"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_test_order"); else _explicitNullProperties?.Remove("is_test_order"); } }
-        private bool? _explicitNullValueIsTestOrder = default!;
         /// <summary>The is_track_android_app_uninstall_supported property</summary>
         public bool? IsTrackAndroidAppUninstallSupported { get => _explicitNullValueIsTrackAndroidAppUninstallSupported; set { _explicitNullValueIsTrackAndroidAppUninstallSupported = value; AdditionalData?.Remove("is_track_android_app_uninstall_supported"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_track_android_app_uninstall_supported"); else _explicitNullProperties?.Remove("is_track_android_app_uninstall_supported"); } }
         private bool? _explicitNullValueIsTrackAndroidAppUninstallSupported = default!;
@@ -15859,16 +15820,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The last_shared_report_expiration property</summary>
         public DateTimeOffset? LastSharedReportExpiration { get => _explicitNullValueLastSharedReportExpiration; set { _explicitNullValueLastSharedReportExpiration = value; AdditionalData?.Remove("last_shared_report_expiration"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_shared_report_expiration"); else _explicitNullProperties?.Remove("last_shared_report_expiration"); } }
         private DateTimeOffset? _explicitNullValueLastSharedReportExpiration = default!;
-        /// <summary>The last_updated property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? LastUpdated { get => _explicitNullValueLastUpdated; set { _explicitNullValueLastUpdated = value; AdditionalData?.Remove("last_updated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_updated"); else _explicitNullProperties?.Remove("last_updated"); } }
-        private string? _explicitNullValueLastUpdated = default!;
-#nullable restore
-#else
-        public string LastUpdated { get => _explicitNullValueLastUpdated; set { _explicitNullValueLastUpdated = value; AdditionalData?.Remove("last_updated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_updated"); else _explicitNullProperties?.Remove("last_updated"); } }
-        private string _explicitNullValueLastUpdated = default!;
-#endif
         /// <summary>The last_updated_by property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -17289,16 +17240,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string MerchantId { get => _explicitNullValueMerchantId; set { _explicitNullValueMerchantId = value; AdditionalData?.Remove("merchant_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("merchant_id"); else _explicitNullProperties?.Remove("merchant_id"); } }
         private string _explicitNullValueMerchantId = default!;
 #endif
-        /// <summary>The merchant_order_id property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? MerchantOrderId { get => _explicitNullValueMerchantOrderId; set { _explicitNullValueMerchantOrderId = value; AdditionalData?.Remove("merchant_order_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("merchant_order_id"); else _explicitNullProperties?.Remove("merchant_order_id"); } }
-        private string? _explicitNullValueMerchantOrderId = default!;
-#nullable restore
-#else
-        public string MerchantOrderId { get => _explicitNullValueMerchantOrderId; set { _explicitNullValueMerchantOrderId = value; AdditionalData?.Remove("merchant_order_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("merchant_order_id"); else _explicitNullProperties?.Remove("merchant_order_id"); } }
-        private string _explicitNullValueMerchantOrderId = default!;
-#endif
         /// <summary>The merchant_page property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -18442,16 +18383,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
 #else
         public List<long?> OrderingInfo { get => _explicitNullValueOrderingInfo; set { _explicitNullValueOrderingInfo = value; AdditionalData?.Remove("ordering_info"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ordering_info"); else _explicitNullProperties?.Remove("ordering_info"); } }
         private List<long?> _explicitNullValueOrderingInfo = default!;
-#endif
-        /// <summary>The order_status property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus? OrderStatus { get => _explicitNullValueOrderStatus; set { _explicitNullValueOrderStatus = value; AdditionalData?.Remove("order_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("order_status"); else _explicitNullProperties?.Remove("order_status"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus? _explicitNullValueOrderStatus = default!;
-#nullable restore
-#else
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus OrderStatus { get => _explicitNullValueOrderStatus; set { _explicitNullValueOrderStatus = value; AdditionalData?.Remove("order_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("order_status"); else _explicitNullProperties?.Remove("order_status"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus _explicitNullValueOrderStatus = default!;
 #endif
         /// <summary>The org_ad_account_count property</summary>
         public long? OrgAdAccountCount { get => _explicitNullValueOrgAdAccountCount; set { _explicitNullValueOrgAdAccountCount = value; AdditionalData?.Remove("org_ad_account_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("org_ad_account_count"); else _explicitNullProperties?.Remove("org_ad_account_count"); } }
@@ -22426,16 +22357,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string SelectedPowerEditorPane { get => _explicitNullValueSelectedPowerEditorPane; set { _explicitNullValueSelectedPowerEditorPane = value; AdditionalData?.Remove("selected_power_editor_pane"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selected_power_editor_pane"); else _explicitNullProperties?.Remove("selected_power_editor_pane"); } }
         private string _explicitNullValueSelectedPowerEditorPane = default!;
 #endif
-        /// <summary>The selected_shipping_option property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption? SelectedShippingOption { get => _explicitNullValueSelectedShippingOption; set { _explicitNullValueSelectedShippingOption = value; AdditionalData?.Remove("selected_shipping_option"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selected_shipping_option"); else _explicitNullProperties?.Remove("selected_shipping_option"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption? _explicitNullValueSelectedShippingOption = default!;
-#nullable restore
-#else
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption SelectedShippingOption { get => _explicitNullValueSelectedShippingOption; set { _explicitNullValueSelectedShippingOption = value; AdditionalData?.Remove("selected_shipping_option"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selected_shipping_option"); else _explicitNullProperties?.Remove("selected_shipping_option"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption _explicitNullValueSelectedShippingOption = default!;
-#endif
         /// <summary>The selected_stat_range property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -22601,6 +22522,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string ServicePricingPolicy { get => _explicitNullValueServicePricingPolicy; set { _explicitNullValueServicePricingPolicy = value; AdditionalData?.Remove("service_pricing_policy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy"); else _explicitNullProperties?.Remove("service_pricing_policy"); } }
         private string _explicitNullValueServicePricingPolicy = default!;
 #endif
+        /// <summary>The service_pricing_policy_info property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo? ServicePricingPolicyInfo { get => _explicitNullValueServicePricingPolicyInfo; set { _explicitNullValueServicePricingPolicyInfo = value; AdditionalData?.Remove("service_pricing_policy_info"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy_info"); else _explicitNullProperties?.Remove("service_pricing_policy_info"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo? _explicitNullValueServicePricingPolicyInfo = default!;
+#nullable restore
+#else
+        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo ServicePricingPolicyInfo { get => _explicitNullValueServicePricingPolicyInfo; set { _explicitNullValueServicePricingPolicyInfo = value; AdditionalData?.Remove("service_pricing_policy_info"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_pricing_policy_info"); else _explicitNullProperties?.Remove("service_pricing_policy_info"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo _explicitNullValueServicePricingPolicyInfo = default!;
+#endif
         /// <summary>The session_timeout_interval property</summary>
         public long? SessionTimeoutInterval { get => _explicitNullValueSessionTimeoutInterval; set { _explicitNullValueSessionTimeoutInterval = value; AdditionalData?.Remove("session_timeout_interval"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("session_timeout_interval"); else _explicitNullProperties?.Remove("session_timeout_interval"); } }
         private long? _explicitNullValueSessionTimeoutInterval = default!;
@@ -22731,26 +22662,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
 #else
         public global::Soenneker.Facebook.OpenApiClient.Models.CustomAudienceSharingStatus SharingStatus { get => _explicitNullValueSharingStatus; set { _explicitNullValueSharingStatus = value; AdditionalData?.Remove("sharing_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sharing_status"); else _explicitNullProperties?.Remove("sharing_status"); } }
         private global::Soenneker.Facebook.OpenApiClient.Models.CustomAudienceSharingStatus _explicitNullValueSharingStatus = default!;
-#endif
-        /// <summary>The ship_by_date property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? ShipByDate { get => _explicitNullValueShipByDate; set { _explicitNullValueShipByDate = value; AdditionalData?.Remove("ship_by_date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ship_by_date"); else _explicitNullProperties?.Remove("ship_by_date"); } }
-        private string? _explicitNullValueShipByDate = default!;
-#nullable restore
-#else
-        public string ShipByDate { get => _explicitNullValueShipByDate; set { _explicitNullValueShipByDate = value; AdditionalData?.Remove("ship_by_date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ship_by_date"); else _explicitNullProperties?.Remove("ship_by_date"); } }
-        private string _explicitNullValueShipByDate = default!;
-#endif
-        /// <summary>The shipping_address property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress? ShippingAddress { get => _explicitNullValueShippingAddress; set { _explicitNullValueShippingAddress = value; AdditionalData?.Remove("shipping_address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shipping_address"); else _explicitNullProperties?.Remove("shipping_address"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress? _explicitNullValueShippingAddress = default!;
-#nullable restore
-#else
-        public global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress ShippingAddress { get => _explicitNullValueShippingAddress; set { _explicitNullValueShippingAddress = value; AdditionalData?.Remove("shipping_address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shipping_address"); else _explicitNullProperties?.Remove("shipping_address"); } }
-        private global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress _explicitNullValueShippingAddress = default!;
 #endif
         /// <summary>The shipping_weight_unit property</summary>
         public global::Soenneker.Facebook.OpenApiClient.Models.ProductItemShippingWeightUnit? ShippingWeightUnit { get => _explicitNullValueShippingWeightUnit; set { _explicitNullValueShippingWeightUnit = value; AdditionalData?.Remove("shipping_weight_unit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shipping_weight_unit"); else _explicitNullProperties?.Remove("shipping_weight_unit"); } }
@@ -26277,7 +26188,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(2655)
+            return new Dictionary<string, Action<IParseNode>>(2647)
             {
                 { "a_plus_c_survey_seen", n => { APlusCSurveySeen = n.GetBoolValue(); } },
                 { "aam_rules", n => { AamRules = n.GetStringValue(); } },
@@ -26353,6 +26264,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "additional_image_urls", n => { AdditionalImageUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "additional_info", n => { AdditionalInfo = n.GetStringValue(); } },
                 { "additional_urls", n => { AdditionalUrls = n.GetCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUrlsItem>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUrlsItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "additional_utm_params", n => { AdditionalUtmParams = n.GetCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "additional_variant_attributes", n => { AdditionalVariantAttributes = n.GetCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalVariantAttributesItem>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalVariantAttributesItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "address", n => { Address = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "address_in_chinese", n => { AddressInChinese = n.GetStringValue(); } },
@@ -26646,7 +26558,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "business_verification_status", n => { BusinessVerificationStatus = n.GetStringValue(); } },
                 { "business_vertical", n => { BusinessVertical = n.GetStringValue(); } },
                 { "business_zip", n => { BusinessZip = n.GetStringValue(); } },
-                { "buyer_details", n => { BuyerDetails = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails.CreateFromDiscriminatorValue); } },
                 { "buying_type", n => { BuyingType = n.GetStringValue(); } },
                 { "cadence", n => { Cadence = n.GetStringValue(); } },
                 { "call_ads_phone_data_use_case", n => { CallAdsPhoneDataUseCase = n.GetStringValue(); } },
@@ -26801,7 +26712,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "contact_first_name", n => { ContactFirstName = n.GetStringValue(); } },
                 { "contact_last_name", n => { ContactLastName = n.GetStringValue(); } },
                 { "container_effect_enum", n => { ContainerEffectEnum = n.GetLongValue(); } },
-                { "contains_bopis_items", n => { ContainsBopisItems = n.GetBoolValue(); } },
                 { "content_category", n => { ContentCategory = n.GetStringValue(); } },
                 { "content_delivery_deadline", n => { ContentDeliveryDeadline = n.GetStringValue(); } },
                 { "content_delivery_start_date", n => { ContentDeliveryStartDate = n.GetStringValue(); } },
@@ -26839,7 +26749,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "cover_photo", n => { CoverPhoto = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Photo>(global::Soenneker.Facebook.OpenApiClient.Models.Photo.CreateFromDiscriminatorValue); } },
                 { "cpm", n => { Cpm = n.GetLongValue(); } },
                 { "create_cta_sticker_opt_in_status", n => { CreateCtaStickerOptInStatus = n.GetStringValue(); } },
-                { "created", n => { Created = n.GetStringValue(); } },
+                { "created", n => { Created = n.GetDateTimeOffsetValue(); } },
                 { "created_by", n => { CreatedBy = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "created_date", n => { CreatedDate = n.GetDateTimeOffsetValue(); } },
                 { "created_time", n => { CreatedTime = n.GetDateTimeOffsetValue(); } },
@@ -27099,7 +27009,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "errors", n => { Errors = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
                 { "estimated_ad_budget", n => { EstimatedAdBudget = n.GetLongValue(); } },
                 { "estimated_custom_audience_size", n => { EstimatedCustomAudienceSize = n.GetLongValue(); } },
-                { "estimated_payment_details", n => { EstimatedPaymentDetails = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails.CreateFromDiscriminatorValue); } },
                 { "estimated_reach", n => { EstimatedReach = n.GetLongValue(); } },
                 { "evaluation_spec", n => { EvaluationSpec = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.AdRuleEvaluationSpec>(global::Soenneker.Facebook.OpenApiClient.Models.AdRuleEvaluationSpec.CreateFromDiscriminatorValue); } },
                 { "evaluation_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.AdRuleEvaluationSpecEvaluationType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEvaluationType = default; _explicitNullProperties?.Remove("evaluation_type"); AdditionalData["evaluation_type"] = unknown; } else { EvaluationType = parsed; AdditionalData.Remove("evaluation_type"); } } },
@@ -27546,7 +27455,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "is_from_ad", n => { IsFromAd = n.GetBoolValue(); } },
                 { "is_from_page_post", n => { IsFromPagePost = n.GetBoolValue(); } },
                 { "is_gifted_subscription", n => { IsGiftedSubscription = n.GetBoolValue(); } },
-                { "is_group_buy", n => { IsGroupBuy = n.GetBoolValue(); } },
                 { "is_grouping_disabled", n => { IsGroupingDisabled = n.GetBoolValue(); } },
                 { "is_guest_user", n => { IsGuestUser = n.GetBoolValue(); } },
                 { "is_hidden", n => { IsHidden = n.GetBoolValue(); } },
@@ -27593,6 +27501,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "is_pinned", n => { IsPinned = n.GetBoolValue(); } },
                 { "is_popular", n => { IsPopular = n.GetBoolValue(); } },
                 { "is_prepay_account", n => { IsPrepayAccount = n.GetBoolValue(); } },
+                { "is_previously_messaged", n => { IsPreviouslyMessaged = n.GetBoolValue(); } },
                 { "is_primary", n => { IsPrimary = n.GetBoolValue(); } },
                 { "is_private", n => { IsPrivate = n.GetBoolValue(); } },
                 { "is_published", n => { IsPublished = n.GetBoolValue(); } },
@@ -27618,7 +27527,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "is_tax_id_required", n => { IsTaxIdRequired = n.GetBoolValue(); } },
                 { "is_test", n => { IsTest = n.GetBoolValue(); } },
                 { "is_test_merchant", n => { IsTestMerchant = n.GetBoolValue(); } },
-                { "is_test_order", n => { IsTestOrder = n.GetBoolValue(); } },
                 { "is_track_android_app_uninstall_supported", n => { IsTrackAndroidAppUninstallSupported = n.GetBoolValue(); } },
                 { "is_track_ios_app_uninstall_supported", n => { IsTrackIosAppUninstallSupported = n.GetBoolValue(); } },
                 { "is_trp", n => { IsTrp = n.GetBoolValue(); } },
@@ -27675,7 +27583,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "last_update_time", n => { LastUpdateTime = n.GetDateTimeOffsetValue(); } },
                 { "last_update_timestamp", n => { LastUpdateTimestamp = n.GetDateTimeOffsetValue(); } },
                 { "last_update_user", n => { LastUpdateUser = n.GetStringValue(); } },
-                { "last_updated", n => { LastUpdated = n.GetStringValue(); } },
                 { "last_updated_by", n => { LastUpdatedBy = n.GetStringValue(); } },
                 { "last_updated_by_app_id", n => { LastUpdatedByAppId = n.GetStringValue(); } },
                 { "last_updated_date", n => { LastUpdatedDate = n.GetDateTimeOffsetValue(); } },
@@ -27843,7 +27750,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "merchant_business_id", n => { MerchantBusinessId = n.GetStringValue(); } },
                 { "merchant_categories", n => { MerchantCategories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "merchant_id", n => { MerchantId = n.GetStringValue(); } },
-                { "merchant_order_id", n => { MerchantOrderId = n.GetStringValue(); } },
                 { "merchant_page", n => { MerchantPage = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Profile>(global::Soenneker.Facebook.OpenApiClient.Models.Profile.CreateFromDiscriminatorValue); } },
                 { "merchant_review_status", n => { MerchantReviewStatus = n.GetStringValue(); } },
                 { "merchant_status", n => { var parsed = n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.CommercemerchantsettingsMerchantStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMerchantStatus = default; _explicitNullProperties?.Remove("merchant_status"); AdditionalData["merchant_status"] = unknown; } else { MerchantStatus = parsed; AdditionalData.Remove("merchant_status"); } } },
@@ -27990,7 +27896,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "optimization_goal_name", n => { OptimizationGoalName = n.GetStringValue(); } },
                 { "optimization_sub_event", n => { var parsed = n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.AdcampaignOptimizationSubEvent>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueOptimizationSubEvent = default; _explicitNullProperties?.Remove("optimization_sub_event"); AdditionalData["optimization_sub_event"] = unknown; } else { OptimizationSubEvent = parsed; AdditionalData.Remove("optimization_sub_event"); } } },
                 { "order_index", n => { OrderIndex = n.GetLongValue(); } },
-                { "order_status", n => { OrderStatus = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus.CreateFromDiscriminatorValue); } },
                 { "ordering_index", n => { OrderingIndex = n.GetLongValue(); } },
                 { "ordering_info", n => { OrderingInfo = n.GetCollectionOfPrimitiveValues<long?>()?.AsList(); } },
                 { "org_ad_account_count", n => { OrgAdAccountCount = n.GetLongValue(); } },
@@ -28449,7 +28354,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "selected_page", n => { SelectedPage = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Page>(global::Soenneker.Facebook.OpenApiClient.Models.Page.CreateFromDiscriminatorValue); } },
                 { "selected_page_section", n => { SelectedPageSection = n.GetStringValue(); } },
                 { "selected_power_editor_pane", n => { SelectedPowerEditorPane = n.GetStringValue(); } },
-                { "selected_shipping_option", n => { SelectedShippingOption = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption.CreateFromDiscriminatorValue); } },
                 { "selected_stat_range", n => { SelectedStatRange = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedStatRange>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedStatRange.CreateFromDiscriminatorValue); } },
                 { "seller_id", n => { SellerId = n.GetStringValue(); } },
                 { "send_bill_to", n => { var parsed = (n.GetStringValue() == "" ? global::Soenneker.Facebook.OpenApiClient.Models.ExtendedcreditowningCreditAllocationConfigsSendBillToEnumParam.EmptyString : n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.ExtendedcreditowningCreditAllocationConfigsSendBillToEnumParam>()); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueSendBillTo = default; _explicitNullProperties?.Remove("send_bill_to"); AdditionalData["send_bill_to"] = unknown; } else { SendBillTo = parsed; AdditionalData.Remove("send_bill_to"); } } },
@@ -28467,6 +28371,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "server_ip_whitelist", n => { ServerIpWhitelist = n.GetStringValue(); } },
                 { "server_ips", n => { ServerIps = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "service_pricing_policy", n => { ServicePricingPolicy = n.GetStringValue(); } },
+                { "service_pricing_policy_info", n => { ServicePricingPolicyInfo = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo.CreateFromDiscriminatorValue); } },
                 { "session_timeout_interval", n => { SessionTimeoutInterval = n.GetLongValue(); } },
                 { "session_type", n => { SessionType = n.GetStringValue(); } },
                 { "setup_status", n => { SetupStatus = n.GetStringValue(); } },
@@ -28485,8 +28390,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "shares", n => { Shares = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShares>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShares.CreateFromDiscriminatorValue); } },
                 { "shares_count", n => { SharesCount = n.GetLongValue(); } },
                 { "sharing_status", n => { SharingStatus = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.CustomAudienceSharingStatus>(global::Soenneker.Facebook.OpenApiClient.Models.CustomAudienceSharingStatus.CreateFromDiscriminatorValue); } },
-                { "ship_by_date", n => { ShipByDate = n.GetStringValue(); } },
-                { "shipping_address", n => { ShippingAddress = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress>(global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress.CreateFromDiscriminatorValue); } },
                 { "shipping_weight_unit", n => { var parsed = n.GetEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.ProductItemShippingWeightUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueShippingWeightUnit = default; _explicitNullProperties?.Remove("shipping_weight_unit"); AdditionalData["shipping_weight_unit"] = unknown; } else { ShippingWeightUnit = parsed; AdditionalData.Remove("shipping_weight_unit"); } } },
                 { "shipping_weight_value", n => { ShippingWeightValue = n.GetFloatValue(); } },
                 { "shop_status", n => { ShopStatus = n.GetStringValue(); } },
@@ -29001,6 +28904,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("additional_image_urls", AdditionalImageUrls);
             writer.WriteStringValue("additional_info", AdditionalInfo);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUrlsItem>("additional_urls", AdditionalUrls);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalUtmParamsItem>("additional_utm_params", AdditionalUtmParams);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseAdditionalVariantAttributesItem>("additional_variant_attributes", AdditionalVariantAttributes);
             writer.WriteStringValue("add_overlays_opt_in_status", AddOverlaysOptInStatus);
             writer.WriteObjectValue<UntypedNode>("address", Address);
@@ -29311,7 +29215,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("business_verification_status", BusinessVerificationStatus);
             writer.WriteStringValue("business_vertical", BusinessVertical);
             writer.WriteStringValue("business_zip", BusinessZip);
-            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseBuyerDetails>("buyer_details", BuyerDetails);
             writer.WriteStringValue("buying_type", BuyingType);
             writer.WriteStringValue("cadence", Cadence);
             writer.WriteStringValue("call_ads_phone_data_use_case", CallAdsPhoneDataUseCase);
@@ -29466,7 +29369,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("contact_first_name", ContactFirstName);
             writer.WriteStringValue("contact_last_name", ContactLastName);
             writer.WriteLongValue("container_effect_enum", ContainerEffectEnum);
-            writer.WriteBoolValue("contains_bopis_items", ContainsBopisItems);
             writer.WriteStringValue("content_category", ContentCategory);
             writer.WriteStringValue("content_delivery_deadline", ContentDeliveryDeadline);
             writer.WriteStringValue("content_delivery_start_date", ContentDeliveryStartDate);
@@ -29504,7 +29406,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Photo>("cover_photo", CoverPhoto);
             writer.WriteLongValue("cpm", Cpm);
             writer.WriteStringValue("create_cta_sticker_opt_in_status", CreateCtaStickerOptInStatus);
-            writer.WriteStringValue("created", Created);
+            writer.WriteDateTimeOffsetValue("created", Created);
             writer.WriteObjectValue<UntypedNode>("created_by", CreatedBy);
             writer.WriteDateTimeOffsetValue("created_date", CreatedDate);
             writer.WriteDateTimeOffsetValue("created_time", CreatedTime);
@@ -29764,7 +29666,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("error_user_title", ErrorUserTitle);
             writer.WriteLongValue("estimated_ad_budget", EstimatedAdBudget);
             writer.WriteLongValue("estimated_custom_audience_size", EstimatedCustomAudienceSize);
-            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseEstimatedPaymentDetails>("estimated_payment_details", EstimatedPaymentDetails);
             writer.WriteLongValue("estimated_reach", EstimatedReach);
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.AdRuleEvaluationSpec>("evaluation_spec", EvaluationSpec);
             writer.WriteEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.AdRuleEvaluationSpecEvaluationType>("evaluation_type", EvaluationType);
@@ -30212,7 +30113,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteBoolValue("is_from_ad", IsFromAd);
             writer.WriteBoolValue("is_from_page_post", IsFromPagePost);
             writer.WriteBoolValue("is_gifted_subscription", IsGiftedSubscription);
-            writer.WriteBoolValue("is_group_buy", IsGroupBuy);
             writer.WriteBoolValue("is_grouping_disabled", IsGroupingDisabled);
             writer.WriteBoolValue("is_guest_user", IsGuestUser);
             writer.WriteBoolValue("is_hidden", IsHidden);
@@ -30259,6 +30159,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteBoolValue("is_pinned", IsPinned);
             writer.WriteBoolValue("is_popular", IsPopular);
             writer.WriteBoolValue("is_prepay_account", IsPrepayAccount);
+            writer.WriteBoolValue("is_previously_messaged", IsPreviouslyMessaged);
             writer.WriteBoolValue("is_primary", IsPrimary);
             writer.WriteBoolValue("is_private", IsPrivate);
             writer.WriteBoolValue("is_published", IsPublished);
@@ -30287,7 +30188,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteBoolValue("is_tax_id_required", IsTaxIdRequired);
             writer.WriteBoolValue("is_test", IsTest);
             writer.WriteBoolValue("is_test_merchant", IsTestMerchant);
-            writer.WriteBoolValue("is_test_order", IsTestOrder);
             writer.WriteBoolValue("is_track_android_app_uninstall_supported", IsTrackAndroidAppUninstallSupported);
             writer.WriteBoolValue("is_track_ios_app_uninstall_supported", IsTrackIosAppUninstallSupported);
             writer.WriteBoolValue("is_trp", IsTrp);
@@ -30338,7 +30238,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("last_report_snapshot_id", LastReportSnapshotId);
             writer.WriteDateTimeOffsetValue("last_report_snapshot_time", LastReportSnapshotTime);
             writer.WriteDateTimeOffsetValue("last_shared_report_expiration", LastSharedReportExpiration);
-            writer.WriteStringValue("last_updated", LastUpdated);
             writer.WriteStringValue("last_updated_by", LastUpdatedBy);
             writer.WriteStringValue("last_updated_by_app_id", LastUpdatedByAppId);
             writer.WriteDateTimeOffsetValue("last_updated_date", LastUpdatedDate);
@@ -30509,7 +30408,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("merchant_business_id", MerchantBusinessId);
             writer.WriteCollectionOfPrimitiveValues<string>("merchant_categories", MerchantCategories);
             writer.WriteStringValue("merchant_id", MerchantId);
-            writer.WriteStringValue("merchant_order_id", MerchantOrderId);
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Profile>("merchant_page", MerchantPage);
             writer.WriteStringValue("merchant_review_status", MerchantReviewStatus);
             writer.WriteEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.CommercemerchantsettingsMerchantStatus>("merchant_status", MerchantStatus);
@@ -30658,7 +30556,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteLongValue("order_index", OrderIndex);
             writer.WriteLongValue("ordering_index", OrderingIndex);
             writer.WriteCollectionOfPrimitiveValues<long?>("ordering_info", OrderingInfo);
-            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseOrderStatus>("order_status", OrderStatus);
             writer.WriteLongValue("org_ad_account_count", OrgAdAccountCount);
             writer.WriteLongValue("organic_leads_count", OrganicLeadsCount);
             writer.WriteStringValue("origin_airport", OriginAirport);
@@ -31113,7 +31010,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.Page>("selected_page", SelectedPage);
             writer.WriteStringValue("selected_page_section", SelectedPageSection);
             writer.WriteStringValue("selected_power_editor_pane", SelectedPowerEditorPane);
-            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedShippingOption>("selected_shipping_option", SelectedShippingOption);
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseSelectedStatRange>("selected_stat_range", SelectedStatRange);
             writer.WriteStringValue("seller_id", SellerId);
             writer.WriteEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.ExtendedcreditowningCreditAllocationConfigsSendBillToEnumParam>("send_bill_to", SendBillTo);
@@ -31134,6 +31030,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("server_ips", ServerIps);
             writer.WriteStringValue("server_ip_whitelist", ServerIpWhitelist);
             writer.WriteStringValue("service_pricing_policy", ServicePricingPolicy);
+            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseServicePricingPolicyInfo>("service_pricing_policy_info", ServicePricingPolicyInfo);
             writer.WriteLongValue("session_timeout_interval", SessionTimeoutInterval);
             writer.WriteStringValue("session_type", SessionType);
             writer.WriteStringValue("setup_status", SetupStatus);
@@ -31152,8 +31049,6 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShares>("shares", Shares);
             writer.WriteLongValue("shares_count", SharesCount);
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.CustomAudienceSharingStatus>("sharing_status", SharingStatus);
-            writer.WriteStringValue("ship_by_date", ShipByDate);
-            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetId200ResponseShippingAddress>("shipping_address", ShippingAddress);
             writer.WriteEnumValue<global::Soenneker.Facebook.OpenApiClient.Models.ProductItemShippingWeightUnit>("shipping_weight_unit", ShippingWeightUnit);
             writer.WriteFloatValue("shipping_weight_value", ShippingWeightValue);
             writer.WriteBoolValue("shopping_product_tag_eligibility", ShoppingProductTagEligibility);

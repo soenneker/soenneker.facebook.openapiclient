@@ -8,6 +8,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
     public enum AdaccountadrulesLibraryUiCreationSourceEnumParam
     #pragma warning restore CS1591
     {
+        [EnumMember(Value = "ADS_MCP")]
+        #pragma warning disable CS1591
+        AdsMcp,
+        #pragma warning restore CS1591
         [EnumMember(Value = "AM_ACCOUNT_OVERVIEW_RECOMMENDATIONS")]
         #pragma warning disable CS1591
         AmAccountOverviewRecommendations,

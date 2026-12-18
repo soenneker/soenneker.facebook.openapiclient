@@ -27,6 +27,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("app_link") is { } nullNodeAppLink && nullNodeAppLink.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppLink = null;
             if (parseNode.GetChildNode("event_id") is null) { _explicitNullValueEventId = default!; _explicitNullProperties?.Remove("event_id"); }
             else if (parseNode.GetChildNode("event_id") is { } nullNodeEventId && nullNodeEventId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EventId = null;
+            if (parseNode.GetChildNode("instagram_profile_cta_destination") is null) { _explicitNullValueInstagramProfileCtaDestination = default!; _explicitNullProperties?.Remove("instagram_profile_cta_destination"); }
+            else if (parseNode.GetChildNode("instagram_profile_cta_destination") is { } nullNodeInstagramProfileCtaDestination && nullNodeInstagramProfileCtaDestination.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InstagramProfileCtaDestination = null;
             if (parseNode.GetChildNode("ios_url") is null) { _explicitNullValueIosUrl = default!; _explicitNullProperties?.Remove("ios_url"); }
             else if (parseNode.GetChildNode("ios_url") is { } nullNodeIosUrl && nullNodeIosUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IosUrl = null;
             if (parseNode.GetChildNode("land_on_whatsapp_catalog") is null) { _explicitNullValueLandOnWhatsappCatalog = default!; _explicitNullProperties?.Remove("land_on_whatsapp_catalog"); }
@@ -102,6 +104,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
 #else
         public string EventId { get => _explicitNullValueEventId; set { _explicitNullValueEventId = value; AdditionalData?.Remove("event_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event_id"); else _explicitNullProperties?.Remove("event_id"); } }
         private string _explicitNullValueEventId = default!;
+#endif
+        /// <summary>The instagram_profile_cta_destination property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? InstagramProfileCtaDestination { get => _explicitNullValueInstagramProfileCtaDestination; set { _explicitNullValueInstagramProfileCtaDestination = value; AdditionalData?.Remove("instagram_profile_cta_destination"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagram_profile_cta_destination"); else _explicitNullProperties?.Remove("instagram_profile_cta_destination"); } }
+        private string? _explicitNullValueInstagramProfileCtaDestination = default!;
+#nullable restore
+#else
+        public string InstagramProfileCtaDestination { get => _explicitNullValueInstagramProfileCtaDestination; set { _explicitNullValueInstagramProfileCtaDestination = value; AdditionalData?.Remove("instagram_profile_cta_destination"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagram_profile_cta_destination"); else _explicitNullProperties?.Remove("instagram_profile_cta_destination"); } }
+        private string _explicitNullValueInstagramProfileCtaDestination = default!;
 #endif
         /// <summary>The ios_url property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -222,13 +234,14 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(16)
+            return new Dictionary<string, Action<IParseNode>>(17)
             {
                 { "android_url", n => { AndroidUrl = n.GetStringValue(); } },
                 { "app_destination", n => { AppDestination = n.GetStringValue(); } },
                 { "app_link", n => { AppLink = n.GetStringValue(); } },
                 { "application", n => { Application = n.GetStringValue(); } },
                 { "event_id", n => { EventId = n.GetStringValue(); } },
+                { "instagram_profile_cta_destination", n => { InstagramProfileCtaDestination = n.GetStringValue(); } },
                 { "ios_url", n => { IosUrl = n.GetStringValue(); } },
                 { "land_on_whatsapp_catalog", n => { LandOnWhatsappCatalog = n.GetLongValue(); } },
                 { "land_on_whatsapp_profile", n => { LandOnWhatsappProfile = n.GetLongValue(); } },
@@ -254,6 +267,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("application", Application);
             writer.WriteStringValue("app_link", AppLink);
             writer.WriteStringValue("event_id", EventId);
+            writer.WriteStringValue("instagram_profile_cta_destination", InstagramProfileCtaDestination);
             writer.WriteStringValue("ios_url", IosUrl);
             writer.WriteLongValue("land_on_whatsapp_catalog", LandOnWhatsappCatalog);
             writer.WriteLongValue("land_on_whatsapp_profile", LandOnWhatsappProfile);

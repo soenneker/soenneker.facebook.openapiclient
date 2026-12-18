@@ -22,7 +22,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Destinations
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public DestinationsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/destinations{?after*,before*,bulk_pagination*,fields*,filter*,limit*}", pathParameters)
+        public DestinationsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/destinations{?after*,before*,bulk_pagination*,display_format*,fields*,filter*,limit*,summary*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Destinations
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public DestinationsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/destinations{?after*,before*,bulk_pagination*,fields*,filter*,limit*}", rawUrl)
+        public DestinationsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/{nodeId}/destinations{?after*,before*,bulk_pagination*,display_format*,fields*,filter*,limit*,summary*}", rawUrl)
         {
         }
         /// <returns>A <see cref="global::Soenneker.Facebook.OpenApiClient.Models.GetIdDestinations200Response"/></returns>
@@ -116,6 +116,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Destinations
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
+            [QueryParameter("display_format")]
+            public string? DisplayFormat { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("display_format")]
+            public string DisplayFormat { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
             [QueryParameter("fields")]
             public string? Fields { get; set; }
             #pragma warning restore CS1591
@@ -142,6 +155,10 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Destinations
             #pragma warning disable CS1591
             [QueryParameter("limit")]
             public int? Limit { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("summary")]
+            public bool? Summary { get; set; }
             #pragma warning restore CS1591
         }
     }

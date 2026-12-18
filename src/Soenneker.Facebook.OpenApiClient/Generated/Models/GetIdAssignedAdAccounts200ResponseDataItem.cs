@@ -153,6 +153,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("sold_to_address") is { } nullNodeSoldToAddress && nullNodeSoldToAddress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SoldToAddress = null;
             if (parseNode.GetChildNode("spend_cap") is null) { _explicitNullValueSpendCap = default!; _explicitNullProperties?.Remove("spend_cap"); }
             else if (parseNode.GetChildNode("spend_cap") is { } nullNodeSpendCap && nullNodeSpendCap.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SpendCap = null;
+            if (parseNode.GetChildNode("summary") is null) { _explicitNullValueSummary = default!; _explicitNullProperties?.Remove("summary"); }
+            else if (parseNode.GetChildNode("summary") is { } nullNodeSummary && nullNodeSummary.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Summary = null;
             if (parseNode.GetChildNode("tax_id") is null) { _explicitNullValueTaxId = default!; _explicitNullProperties?.Remove("tax_id"); }
             else if (parseNode.GetChildNode("tax_id") is { } nullNodeTaxId && nullNodeTaxId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TaxId = null;
             if (parseNode.GetChildNode("tax_id_status") is null) { _explicitNullValueTaxIdStatus = default!; _explicitNullProperties?.Remove("tax_id_status"); }
@@ -698,6 +700,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         public string SpendCap { get => _explicitNullValueSpendCap; set { _explicitNullValueSpendCap = value; AdditionalData?.Remove("spend_cap"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("spend_cap"); else _explicitNullProperties?.Remove("spend_cap"); } }
         private string _explicitNullValueSpendCap = default!;
 #endif
+        /// <summary>The summary property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary? Summary { get => _explicitNullValueSummary; set { _explicitNullValueSummary = value; AdditionalData?.Remove("summary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("summary"); else _explicitNullProperties?.Remove("summary"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary? _explicitNullValueSummary = default!;
+#nullable restore
+#else
+        public global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary Summary { get => _explicitNullValueSummary; set { _explicitNullValueSummary = value; AdditionalData?.Remove("summary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("summary"); else _explicitNullProperties?.Remove("summary"); } }
+        private global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary _explicitNullValueSummary = default!;
+#endif
         /// <summary>The tax_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -803,7 +815,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(79)
+            return new Dictionary<string, Action<IParseNode>>(80)
             {
                 { "account_id", n => { AccountId = n.GetStringValue(); } },
                 { "account_status", n => { AccountStatus = n.GetLongValue(); } },
@@ -873,6 +885,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "show_checkout_experience", n => { ShowCheckoutExperience = n.GetBoolValue(); } },
                 { "sold_to_address", n => { SoldToAddress = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.CrmAddress>(global::Soenneker.Facebook.OpenApiClient.Models.CrmAddress.CreateFromDiscriminatorValue); } },
                 { "spend_cap", n => { SpendCap = n.GetStringValue(); } },
+                { "summary", n => { Summary = n.GetObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary>(global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary.CreateFromDiscriminatorValue); } },
                 { "tax_id", n => { TaxId = n.GetStringValue(); } },
                 { "tax_id_status", n => { TaxIdStatus = n.GetLongValue(); } },
                 { "tax_id_type", n => { TaxIdType = n.GetStringValue(); } },
@@ -961,6 +974,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteBoolValue("show_checkout_experience", ShowCheckoutExperience);
             writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.CrmAddress>("sold_to_address", SoldToAddress);
             writer.WriteStringValue("spend_cap", SpendCap);
+            writer.WriteObjectValue<global::Soenneker.Facebook.OpenApiClient.Models.GetIdAssignedAdAccounts200ResponseDataItemSummary>("summary", Summary);
             writer.WriteStringValue("tax_id", TaxId);
             writer.WriteLongValue("tax_id_status", TaxIdStatus);
             writer.WriteStringValue("tax_id_type", TaxIdType);

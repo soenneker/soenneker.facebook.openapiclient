@@ -134,10 +134,19 @@ namespace Soenneker.Facebook.OpenApiClient.Item.Collaborative_ads_collaboration_
             [QueryParameter("since")]
             public DateTimeOffset? Since { get; set; }
             #pragma warning restore CS1591
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
             #pragma warning disable CS1591
             [QueryParameter("source")]
-            public global::Soenneker.Facebook.OpenApiClient.Models.BusinesscollaborativeAdsCollaborationRequestsSourceEnumParam? Source { get; set; }
+            public string? Source { get; set; }
             #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("source")]
+            public string Source { get; set; }
+            #pragma warning restore CS1591
+#endif
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591

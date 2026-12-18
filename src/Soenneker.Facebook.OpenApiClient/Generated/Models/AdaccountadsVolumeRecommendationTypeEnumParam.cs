@@ -40,6 +40,14 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         #pragma warning disable CS1591
         Add10OrMoreCreativesToCampaign,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ADD_3_OR_MORE_CREATIVES_TO_CAMPAIGN")]
+        #pragma warning disable CS1591
+        Add3OrMoreCreativesToCampaign,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADD_5_OR_MORE_CREATIVES_TO_CAMPAIGN")]
+        #pragma warning disable CS1591
+        Add5OrMoreCreativesToCampaign,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ADD_FUNDS_TO_RUN_CAMPAIGN")]
         #pragma warning disable CS1591
         AddFundsToRunCampaign,
@@ -47,6 +55,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         [EnumMember(Value = "ADOPT_3P_MTA_CLICKS_VIEWS_MEASUREMENT")]
         #pragma warning disable CS1591
         Adopt3PMtaClicksViewsMeasurement,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADOPT_CATALOG_PRODUCT_VIDEO_35P_PVW_CVG")]
+        #pragma warning disable CS1591
+        AdoptCatalogProductVideo35PPvwCvg,
         #pragma warning restore CS1591
         [EnumMember(Value = "ADOPT_CATALOG_TO_RUN_PRODUCT_CENTRIC_ADS")]
         #pragma warning disable CS1591
@@ -64,9 +76,21 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         #pragma warning disable CS1591
         AdoptCreativeMediaSourcingBundle,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ADOPT_CTD_CONVERSATION_OPTIMIZATION")]
+        #pragma warning disable CS1591
+        AdoptCtdConversationOptimization,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADOPT_CTM_CONVERSATION_OPTIMIZATION")]
+        #pragma warning disable CS1591
+        AdoptCtmConversationOptimization,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ADOPT_CTX_RECOMMENDED_TEMPLATE_BUNDLE")]
         #pragma warning disable CS1591
         AdoptCtxRecommendedTemplateBundle,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADOPT_CUSTOM_ATTRIBUTION")]
+        #pragma warning disable CS1591
+        AdoptCustomAttribution,
         #pragma warning restore CS1591
         [EnumMember(Value = "ADOPT_DAYPARTING_CTX_DEEP_CONVERSATIONS")]
         #pragma warning disable CS1591
@@ -111,6 +135,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         [EnumMember(Value = "ADOPT_SMS_VERIFICATION_FOR_LEAD_QUALITY")]
         #pragma warning disable CS1591
         AdoptSmsVerificationForLeadQuality,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADOPT_TARGET_FREQUENCY_FOR_BRAND_ADS")]
+        #pragma warning disable CS1591
+        AdoptTargetFrequencyForBrandAds,
         #pragma warning restore CS1591
         [EnumMember(Value = "ADOPT_WEBSITE_TO_MESSENGER")]
         #pragma warning disable CS1591
@@ -492,9 +520,17 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         #pragma warning disable CS1591
         BrandAdvertiserAdoptCore6Placements,
         #pragma warning restore CS1591
+        [EnumMember(Value = "BRAND_ADVERTISER_ADOPT_CORE_6_PLACEMENTS_WITHOUT_ACDP_LASER_V2")]
+        #pragma warning disable CS1591
+        BrandAdvertiserAdoptCore6PlacementsWithoutAcdpLaserV2,
+        #pragma warning restore CS1591
         [EnumMember(Value = "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO")]
         #pragma warning disable CS1591
         BrandAdvertiserAdoptShortFormVideo,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "BRAND_ADVERTISER_ADOPT_SHORT_FORM_VIDEO_WITHOUT_ACDP_LASER_V2")]
+        #pragma warning disable CS1591
+        BrandAdvertiserAdoptShortFormVideoWithoutAcdpLaserV2,
         #pragma warning restore CS1591
         [EnumMember(Value = "BRAND_ADVERTISER_INCREASE_CA_OR_LAL_SPEND")]
         #pragma warning disable CS1591
@@ -596,6 +632,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         #pragma warning disable CS1591
         CapiPerformanceMatchKeyV3,
         #pragma warning restore CS1591
+        [EnumMember(Value = "CAPI_PERFORMANCE_MATCH_KEY_V4")]
+        #pragma warning disable CS1591
+        CapiPerformanceMatchKeyV4,
+        #pragma warning restore CS1591
         [EnumMember(Value = "CASH_REWARDS_OPT_IN")]
         #pragma warning disable CS1591
         CashRewardsOptIn,
@@ -671,6 +711,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         [EnumMember(Value = "CONVERT_CTX_REPLIES_TO_CTX_PURCHASE")]
         #pragma warning disable CS1591
         ConvertCtxRepliesToCtxPurchase,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CONVERT_FREQ_CAP_TO_TARGET_FREQ")]
+        #pragma warning disable CS1591
+        ConvertFreqCapToTargetFreq,
         #pragma warning restore CS1591
         [EnumMember(Value = "CONVERT_IG_PROFILE_VISIT_TO_PTWA")]
         #pragma warning disable CS1591
@@ -983,6 +1027,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         [EnumMember(Value = "F2_CONVERSION_LOCATION")]
         #pragma warning disable CS1591
         F2ConversionLocation,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "FLEXIBLE_BUDGET_SHARING_WITHOUT_ACDP_LASER_V2")]
+        #pragma warning disable CS1591
+        FlexibleBudgetSharingWithoutAcdpLaserV2,
         #pragma warning restore CS1591
         [EnumMember(Value = "FRAGMENTATION")]
         #pragma warning disable CS1591
@@ -1652,6 +1700,10 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         #pragma warning disable CS1591
         TargetingCreativeFragmentation,
         #pragma warning restore CS1591
+        [EnumMember(Value = "TEST_GENERAL_UGP_GUIDANCE")]
+        #pragma warning disable CS1591
+        TestGeneralUgpGuidance,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TEST_SGP_MIGRATE_TO_UGP")]
         #pragma warning disable CS1591
         TestSgpMigrateToUgp,
@@ -1835,6 +1887,18 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         [EnumMember(Value = "ZIJI_SGP_UGP_TEST")]
         #pragma warning disable CS1591
         ZijiSgpUgpTest,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ZIJI_TEST_NO_ACDP_LASER_1")]
+        #pragma warning disable CS1591
+        ZijiTestNoAcdpLaser1,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ZIJI_TEST_NO_ACDP_LASER_2")]
+        #pragma warning disable CS1591
+        ZijiTestNoAcdpLaser2,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ZIJI_TEST_NO_ACDP_LASER_3")]
+        #pragma warning disable CS1591
+        ZijiTestNoAcdpLaser3,
         #pragma warning restore CS1591
     }
 }

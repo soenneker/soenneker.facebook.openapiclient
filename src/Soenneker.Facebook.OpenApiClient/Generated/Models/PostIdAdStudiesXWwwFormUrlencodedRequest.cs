@@ -31,6 +31,8 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
             if (parseNode.GetChildNode("end_time") is null) { _explicitNullValueEndTime = default!; _explicitNullProperties?.Remove("end_time"); }
             else if (parseNode.GetChildNode("end_time") is { } nullNodeEndTime && nullNodeEndTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EndTime = null;
+            if (parseNode.GetChildNode("execution_options") is null) { _explicitNullValueExecutionOptions = default!; _explicitNullProperties?.Remove("execution_options"); }
+            else if (parseNode.GetChildNode("execution_options") is { } nullNodeExecutionOptions && nullNodeExecutionOptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExecutionOptions = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("objectives") is null) { _explicitNullValueObjectives = default!; _explicitNullProperties?.Remove("objectives"); }
@@ -96,6 +98,16 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <summary>The end_time property</summary>
         public long? EndTime { get => _explicitNullValueEndTime; set { _explicitNullValueEndTime = value; AdditionalData?.Remove("end_time"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("end_time"); else _explicitNullProperties?.Remove("end_time"); } }
         private long? _explicitNullValueEndTime = default!;
+        /// <summary>The execution_options property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ExecutionOptions { get => _explicitNullValueExecutionOptions; set { _explicitNullValueExecutionOptions = value; AdditionalData?.Remove("execution_options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("execution_options"); else _explicitNullProperties?.Remove("execution_options"); } }
+        private string? _explicitNullValueExecutionOptions = default!;
+#nullable restore
+#else
+        public string ExecutionOptions { get => _explicitNullValueExecutionOptions; set { _explicitNullValueExecutionOptions = value; AdditionalData?.Remove("execution_options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("execution_options"); else _explicitNullProperties?.Remove("execution_options"); } }
+        private string _explicitNullValueExecutionOptions = default!;
+#endif
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -165,7 +177,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(13)
+            return new Dictionary<string, Action<IParseNode>>(14)
             {
                 { "cells", n => { Cells = n.GetStringValue(); } },
                 { "client_business", n => { ClientBusiness = n.GetStringValue(); } },
@@ -174,6 +186,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
                 { "creative_test_config", n => { CreativeTestConfig = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "end_time", n => { EndTime = n.GetLongValue(); } },
+                { "execution_options", n => { ExecutionOptions = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "objectives", n => { Objectives = n.GetStringValue(); } },
                 { "observation_end_time", n => { ObservationEndTime = n.GetLongValue(); } },
@@ -196,6 +209,7 @@ namespace Soenneker.Facebook.OpenApiClient.Models
             writer.WriteStringValue("creative_test_config", CreativeTestConfig);
             writer.WriteStringValue("description", Description);
             writer.WriteLongValue("end_time", EndTime);
+            writer.WriteStringValue("execution_options", ExecutionOptions);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("objectives", Objectives);
             writer.WriteLongValue("observation_end_time", ObservationEndTime);
